@@ -1,21 +1,22 @@
 {
-  "company": "Reyes Contractor Group",
-  "asOf": "2026-02-06",
-  "source": "Extracted from Excel",
+  "company": "National Lift Truck Service",
+  "asOf": "Current Year",
+  "source": "NLTS-PR FS 12 31 2024 Rev156-3.xlsm",
+  "extractedAt": "2026-02-06T03:46:15.751557",
   "solvencyRatios": [
     {
       "name": "Current Ratio",
-      "current": 1.8043500914734225,
-      "prior": 2.1570286150874414,
+      "current": 1.1604501048331173,
+      "prior": 1.412176414719265,
       "unit": "",
-      "status": "good",
+      "status": "warning",
       "industryBenchmark": 1.5,
-      "industryLabel": "Construction Industry Avg"
+      "industryLabel": "Industrial Equipment Avg"
     },
     {
       "name": "Quick Ratio",
-      "current": 1.8043500914734225,
-      "prior": 2.1570286150874414,
+      "current": 1.1604501048331173,
+      "prior": 1.412176414719265,
       "unit": "",
       "status": "good",
       "industryBenchmark": 1.0,
@@ -25,26 +26,26 @@
   "profitabilityRatios": [
     {
       "name": "Net Profit Margin",
-      "current": 0.1780344480954602,
-      "prior": 0.10397960065842447,
+      "current": 0.04023536691303328,
+      "prior": 0,
       "unit": "%",
-      "status": "good",
+      "status": "warning",
       "industryBenchmark": 0.05,
       "industryLabel": "Target"
     },
     {
       "name": "Gross Profit Margin",
-      "current": 0.3503477865223219,
-      "prior": 0.187105649214951,
+      "current": 0.14175133083113226,
+      "prior": 0,
       "unit": "%",
-      "status": "good",
+      "status": "warning",
       "industryBenchmark": 0.25,
       "industryLabel": "Target"
     },
     {
       "name": "Return on Assets (ROA)",
-      "current": 0.14546456933400911,
-      "prior": 0.17407390068423248,
+      "current": 0.09956683301036999,
+      "prior": 0.0,
       "unit": "%",
       "status": "good",
       "industryBenchmark": 0.05,
@@ -52,8 +53,8 @@
     },
     {
       "name": "Return on Equity (ROE)",
-      "current": 0.3029003609185128,
-      "prior": 0.3187016497966262,
+      "current": 0.6264342635519229,
+      "prior": 0.0,
       "unit": "%",
       "status": "good",
       "industryBenchmark": 0.15,
@@ -63,17 +64,17 @@
   "safetyRatios": [
     {
       "name": "Debt to Equity",
-      "current": 1.0822964815783203,
-      "prior": 0.8308410884337357,
+      "current": 5.291595751435411,
+      "prior": 14.817780459601336,
       "unit": "",
-      "status": "good",
+      "status": "warning",
       "industryBenchmark": 1.5,
       "industryLabel": "Max Recommended"
     },
     {
       "name": "Debt Ratio",
-      "current": 0.5197609904032355,
-      "prior": 0.45380295083092714,
+      "current": 0.8410578111647029,
+      "prior": 0.9367800050990717,
       "unit": "",
       "status": "warning",
       "industryBenchmark": 0.5,

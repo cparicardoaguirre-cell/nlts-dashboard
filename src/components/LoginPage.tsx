@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, FormEvent } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -10,7 +10,7 @@ export default function LoginPage() {
     const { login } = useAuth();
     const { language } = useLanguage();
 
-    const handleSubmit = async (e: React.FormEvent) => {
+    const handleSubmit = async (e: FormEvent) => {
         e.preventDefault();
         setError('');
         setIsLoading(true);
@@ -35,8 +35,8 @@ export default function LoginPage() {
                 <div className="login-header">
                     <img src="/cpa-logo.png" alt="CPA Ricardo Aguirre" className="login-logo" />
                     <h1 className="login-title">
-                        <span className="login-title-main">Reyes Contractor Group</span>
-                        <span className="login-title-sub">Insight</span>
+                        <span className="login-title-main">National Lift Truck Service</span>
+                        <span className="login-title-sub">Financial & Operational Insight</span>
                     </h1>
                     <p className="login-subtitle">
                         {language === 'es'

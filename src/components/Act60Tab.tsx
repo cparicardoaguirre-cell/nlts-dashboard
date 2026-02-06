@@ -165,7 +165,7 @@ export default function Act60Tab() {
                             {language === 'es' ? 'Análisis Basado en NotebookLM' : 'Analysis Powered by NotebookLM'}
                         </h3>
                         <p className="text-xs text-emerald-700">
-                            {language === 'es' ? 'Contexto: Reyes Contractor Group' : 'Context: Reyes Contractor Group'}
+                            {language === 'es' ? 'Contexto: National Lift Truck Service' : 'Context: National Lift Truck Service'}
                         </p>
                     </div>
                 </div>

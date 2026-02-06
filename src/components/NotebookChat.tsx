@@ -22,9 +22,9 @@ export default function NotebookChat() {
         {
             role: 'system', content: isProduction
                 ? (language === 'es'
-                    ? '🤖 Conectando con el Asistente IA de Reyes Construcción...'
-                    : '🤖 Connecting to Reyes Construcción AI Assistant...')
-                : 'Connected to Reyes Construcción Operational Notebook. Ask me about inventory, contracts, or financials.'
+                    ? '🤖 Conectando con el Asistente IA de NLTS-PR...'
+                    : '🤖 Connecting to NLTS-PR AI Assistant...')
+                : 'Connected to NLTS-PR Operational Notebook. Ask me about inventory, contracts, or financials.'
         }
     ])
     const [input, setInput] = useState('')
@@ -133,7 +133,7 @@ export default function NotebookChat() {
                     <span style={{ fontSize: '1.5rem' }}>🤖</span>
                     <div>
                         <h2 style={{ margin: 0, fontSize: '1rem' }}>
-                            {language === 'es' ? 'Asistente IA de Reyes Construcción' : 'Reyes Construcción AI Assistant'}
+                            {language === 'es' ? 'Asistente IA de NLTS-PR' : 'NLTS-PR AI Assistant'}
                         </h2>
                         <p style={{ margin: 0, fontSize: '0.75rem', color: 'var(--text-secondary)' }}>
                             {language === 'es' ? 'Powered by Google NotebookLM' : 'Powered by Google NotebookLM'}
@@ -173,8 +173,8 @@ export default function NotebookChat() {
                     }}>🧠</div>
                     <h3 style={{ margin: 0, fontSize: '1.5rem' }}>
                         {language === 'es'
-                            ? 'Accede al Asistente IA de Reyes Construcción'
-                            : 'Access Reyes Construcción AI Assistant'}
+                            ? 'Accede al Asistente IA de NLTS-PR'
+                            : 'Access NLTS-PR AI Assistant'}
                     </h3>
                     <p style={{
                         margin: 0,
@@ -183,8 +183,8 @@ export default function NotebookChat() {
                         lineHeight: '1.6'
                     }}>
                         {language === 'es'
-                            ? 'El chat de NotebookLM te permite hacer preguntas sobre los estados financieros, inventario, contratos y operaciones de Reyes Construcción. Por razones de seguridad, debes abrirlo en una nueva pestaña.'
-                            : 'The NotebookLM chat allows you to ask questions about Reyes Construcción financial statements, inventory, contracts, and operations. For security reasons, you need to open it in a new tab.'}
+                            ? 'El chat de NotebookLM te permite hacer preguntas sobre los estados financieros, inventario, contratos y operaciones de NLTS-PR. Por razones de seguridad, debes abrirlo en una nueva pestaña.'
+                            : 'The NotebookLM chat allows you to ask questions about NLTS-PR financial statements, inventory, contracts, and operations. For security reasons, you need to open it in a new tab.'}
                     </p>
                     <button
                         onClick={() => window.open(NOTEBOOKLM_CHAT_URL, '_blank')}
@@ -214,7 +214,7 @@ export default function NotebookChat() {
                 // Try to embed the iframe
                 <iframe
                     src={NOTEBOOKLM_CHAT_URL}
-                    title="Reyes Construcción AI Assistant"
+                    title="NLTS-PR AI Assistant"
                     style={{
                         flex: 1,
                         width: '100%',

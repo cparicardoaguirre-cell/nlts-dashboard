@@ -11,8 +11,8 @@ const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
 // Credentials - In production, this should be in environment variables or backend
 const VALID_CREDENTIALS = {
-    username: 'reyes',
-    password: 'Reyes2026!'
+    username: 'nlts',
+    password: 'NLTS2026!'
 };
 
 export function AuthProvider({ children }: { children: ReactNode }) {
@@ -21,8 +21,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
     // Check for existing session on mount
     useEffect(() => {
-        const savedAuth = sessionStorage.getItem('reyes_auth');
-        const savedUser = sessionStorage.getItem('reyes_user');
+        const savedAuth = sessionStorage.getItem('nlts_auth');
+        const savedUser = sessionStorage.getItem('nlts_user');
         if (savedAuth === 'true' && savedUser) {
             setIsAuthenticated(true);
             setUser(savedUser);
@@ -33,8 +33,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         if (username === VALID_CREDENTIALS.username && password === VALID_CREDENTIALS.password) {
             setIsAuthenticated(true);
             setUser(username);
-            sessionStorage.setItem('reyes_auth', 'true');
-            sessionStorage.setItem('reyes_user', username);
+            sessionStorage.setItem('nlts_auth', 'true');
+            sessionStorage.setItem('nlts_user', username);
             return true;
         }
         return false;
@@ -43,8 +43,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     const logout = () => {
         setIsAuthenticated(false);
         setUser(null);
-        sessionStorage.removeItem('reyes_auth');
-        sessionStorage.removeItem('reyes_user');
+        sessionStorage.removeItem('nlts_auth');
+        sessionStorage.removeItem('nlts_user');
     };
 
     return (
