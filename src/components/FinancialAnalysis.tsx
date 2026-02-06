@@ -1,0 +1,597 @@
+import { useState, useEffect, useCallback } from 'react';
+import * as Switch from '@radix-ui/react-switch';
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
+import { FinancialRatiosSection } from './FinancialRatiosSection';
+import { useLanguage } from '../context/LanguageContext';
+
+// Type definitions for financial ratios
+interface FinancialRatio {
+    name: string;
+    formula: string;
+    value: number;
+    industryBenchmark: number;
+    variance: number;
+    status: 'above' | 'below' | 'at';
+    interpretation: string;
+}
+
+interface RatioCategory {
+    category: string;
+    description: string;
+    ratios: FinancialRatio[];
+}
+
+// Helper function to get category icons
+function getCategoryIcon(category: string): string {
+    const icons: Record<string, string> = {
+        'Liquidity Ratios': '💧',
+        'Profitability Ratios': '💰',
+        'Leverage Ratios': '⚖️',
+        'Efficiency Ratios': '⚡',
+        'Cash Flow Ratios': '💵'
+    };
+    return icons[category] || '📊';
+}
+
+// Helper function to format ratio values
+function formatRatioValue(value: number, name: string): string {
+    if (!value && value !== 0) return 'N/A';
+    // Percentages
+    if (name.includes('Margin') || name.includes('ROA') || name.includes('ROE') || name.includes('Return')) {
+        return `${value.toFixed(1)}%`;
+    }
+    // Dollar amounts
+    if (name.includes('Working Capital') || name.includes('Free Cash Flow')) {
+        return `$${(value / 1000000).toFixed(2)}M`;
+    }
+    // Days
+    if (name.includes('Days')) {
+        return `${value.toFixed(0)} days`;
+    }
+    // Ratios (default)
+    return value.toFixed(2);
+}
+
+// Snapshot Card component
+function SnapshotCard({ label, value }: { label: string; value: string }) {
+    return (
+        <div style={{
+            backgroundColor: 'var(--bg-secondary)',
+            padding: '1rem',
+            borderRadius: '8px',
+            textAlign: 'center',
+            border: '1px solid var(--border-color)'
+        }}>
+            <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '0.25rem' }}>{label}</div>
+            <div style={{ fontSize: '1.25rem', fontWeight: 700, color: 'var(--accent-primary)' }}>{value}</div>
+        </div>
+    );
+}
+
+// Status Badge component
+function StatusBadge({ status, t }: { status: 'above' | 'below' | 'at'; t: (key: string) => string }) {
+    const getConfig = () => {
+        switch (status) {
+            case 'above':
+                return { label: t('status.above'), color: '#34d399', bg: 'rgba(52, 211, 153, 0.15)' };
+            case 'below':
+                return { label: t('status.below'), color: '#f87171', bg: 'rgba(248, 113, 113, 0.15)' };
+            default:
+                return { label: t('status.atTarget'), color: 'var(--text-secondary)', bg: 'var(--bg-secondary)' };
+        }
+    };
+    const { label, color, bg } = getConfig();
+    return (
+        <span style={{
+            fontSize: '0.7rem',
+            fontWeight: 600,
+            color,
+            backgroundColor: bg,
+            padding: '2px 8px',
+            borderRadius: '4px'
+        }}>
+            {label}
+        </span>
+    );
+}
+
+// New Industry Measures Component
+function IndustryMeasuresSection({ t }: { t: (key: string) => string }) {
+    return (
+        <div className="card" style={{ marginTop: '2rem', borderTop: '4px solid var(--accent-primary)' }}>
+            <h3 style={{ color: 'var(--accent-primary)', display: 'flex', alignItems: 'center', gap: '0.5rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.75rem', marginBottom: '1rem' }}>
+                <span style={{ fontSize: '1.5rem' }}>🏭</span> {t('kpi.title')}
+            </h3>
+
+            <div style={{ background: 'var(--bg-secondary)', padding: '1rem', borderRadius: '8px', marginBottom: '1.5rem', borderLeft: '3px solid #f59e0b' }}>
+                <h4 style={{ margin: '0 0 0.5rem 0', color: '#f59e0b', fontSize: '0.9rem' }}>📒 {t('kpi.sourceTitle')}</h4>
+                <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--text-secondary)' }}>
+                    {t('kpi.sourceDescription')}
+                </p>
+            </div>
+
+            <div style={{ overflowX: 'auto' }}>
+                <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.85rem' }}>
+                    <thead>
+                        <tr style={{ background: 'rgba(59, 130, 246, 0.1)', borderBottom: '2px solid var(--accent-primary)' }}>
+                            <th style={{ textAlign: 'left', padding: '0.75rem', color: 'var(--accent-primary)' }}>{t('kpi.header')}</th>
+                            <th style={{ textAlign: 'left', padding: '0.75rem', color: 'var(--accent-primary)' }}>{t('kpi.bestInClass')}</th>
+                            <th style={{ textAlign: 'left', padding: '0.75rem', color: 'var(--accent-primary)' }}>{t('kpi.actualResult')}</th>
+                            <th style={{ textAlign: 'left', padding: '0.75rem', color: 'var(--accent-primary)' }}>{t('kpi.statusAnalysis')}</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
+                            <td style={{ padding: '0.75rem', fontWeight: 600 }}>{t('kpi.dollarUtilization') || "Gross Profit Margin"}</td>
+                            <td style={{ padding: '0.75rem' }}>18% - 25% (Construction)</td>
+                            <td style={{ padding: '0.75rem', fontWeight: 700, color: '#10b981' }}>22.40%</td>
+                            <td style={{ padding: '0.75rem' }}>Optimista. Acelera pago de impuestos antes del cobro real.</td>
+                        </tr>
+                        <tr style={{ borderBottom: '1px solid var(--border-color)', background: 'rgba(239, 68, 68, 0.05)' }}>
+                            <td style={{ padding: '0.75rem', fontWeight: 600 }}>Operating Cash Flow</td>
+                            <td style={{ padding: '0.75rem' }}>Positive Transactional</td>
+                            <td style={{ padding: '0.75rem', color: '#ef4444', fontWeight: 700 }}>($1.45M)</td>
+                            <td style={{ padding: '0.75rem', color: '#ef4444' }}>Flujo de caja negativo. "Financiando" proyectos con reservas.</td>
+                        </tr>
+                        <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
+                            <td style={{ padding: '0.75rem', fontWeight: 600 }}>Liquidity (Current Ratio)</td>
+                            <td style={{ padding: '0.75rem' }}>&gt; 1.25x</td>
+                            <td style={{ padding: '0.75rem', color: '#10b981' }}>1.80x</td>
+                            <td style={{ padding: '0.75rem' }}>Solvencia técnica sólida, pero liquidez atrapada en AR.</td>
+                        </tr>
+                        <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
+                            <td style={{ padding: '0.75rem', fontWeight: 600 }}>Retainage Exposure</td>
+                            <td style={{ padding: '0.75rem' }}>Variable</td>
+                            <td style={{ padding: '0.75rem' }}>$1.01M</td>
+                            <td style={{ padding: '0.75rem' }}>Retenido acumulado tributando antes de cobrarse.</td>
+                        </tr>
+                        <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
+                            <td style={{ padding: '0.75rem', fontWeight: 600 }}>Underbillings (WIP)</td>
+                            <td style={{ padding: '0.75rem' }}>Minimizar</td>
+                            <td style={{ padding: '0.75rem' }}>$2.0M</td>
+                            <td style={{ padding: '0.75rem' }}>Ingreso reconocido NO facturado. Causa principal del riesgo fiscal.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div style={{ marginTop: '1.5rem' }}>
+                <h4 style={{ color: 'var(--text-primary)', marginBottom: '0.5rem' }}>📐 {t('kpi.masterFormulas')}</h4>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1rem' }}>
+                    <div style={{ background: 'var(--bg-secondary)', padding: '0.75rem', borderRadius: '4px', borderLeft: '2px solid var(--accent-secondary)' }}>
+                        <div style={{ fontWeight: 600, fontSize: '0.85rem' }}>{t('kpi.financialUtilization')}</div>
+                        <div style={{ fontSize: '0.75rem', fontFamily: 'monospace', margin: '0.25rem 0' }}>{t('kpi.financialUtilFormula')}</div>
+                        <div style={{ fontSize: '0.75rem', opacity: 0.8 }}>{t('kpi.goal')}: &gt; 65%</div>
+                    </div>
+                    <div style={{ background: 'var(--bg-secondary)', padding: '0.75rem', borderRadius: '4px', borderLeft: '2px solid var(--accent-secondary)' }}>
+                        <div style={{ fontWeight: 600, fontSize: '0.85rem' }}>{t('kpi.absorptionRate')}</div>
+                        <div style={{ fontSize: '0.75rem', fontFamily: 'monospace', margin: '0.25rem 0' }}>Backlog / Monthly Revenue</div>
+                        <div style={{ fontSize: '0.75rem', opacity: 0.8 }}>{t('kpi.goal')}: 6-12 {t('act60.months')}</div>
+                    </div>
+                    <div style={{ background: 'var(--bg-secondary)', padding: '0.75rem', borderRadius: '4px', borderLeft: '2px solid var(--accent-secondary)' }}>
+                        <div style={{ fontWeight: 600, fontSize: '0.85rem' }}>{t('kpi.hardDown')}</div>
+                        <div style={{ fontSize: '0.75rem', fontFamily: 'monospace', margin: '0.25rem 0' }}>{t('kpi.hardDownFormula')}</div>
+                        <div style={{ fontSize: '0.75rem', opacity: 0.8 }}>{t('kpi.rule')}: {t('kpi.maxDays')}</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    );
+}
+
+export default function FinancialAnalysis() {
+    const { t, language } = useLanguage();
+    const [timeframe, setTimeframe] = useState<'yearly' | 'monthly'>('yearly');
+    const [loading, setLoading] = useState(false);
+    const [financialData, setFinancialData] = useState<any>(null);
+    const [lastSync, setLastSync] = useState<string | null>(null);
+    const [fsRatios, setFsRatios] = useState<any>(null);
+    const [executiveSummary, setExecutiveSummary] = useState<string | null>(null);
+    const [summaryLoading, setSummaryLoading] = useState(false);
+
+    // Detect if running in production (Netlify) vs development (localhost)
+    const isProduction = typeof window !== 'undefined' && window.location.hostname !== 'localhost';
+    const API_BASE_URL = isProduction ? '' : 'http://localhost:3001';
+
+    // Load Executive Summary - Priority: Fetch Fresh > Cache Fallback
+    useEffect(() => {
+        const loadSummary = async () => {
+            setSummaryLoading(true);
+            try {
+                // Try fetching fresh data first
+                const langFile = `/data/executive_summary_${language}.json`;
+                const response = await fetch(langFile);
+                if (response.ok) {
+                    const data = await response.json();
+                    const content = data.content || data.executiveSummary || data; // Handle format variations
+
+                    // Update State & Cache
+                    setExecutiveSummary(JSON.stringify(content)); // Ensure string format if needed or handle object in render
+                    localStorage.setItem('executiveSummary', JSON.stringify(content));
+                    localStorage.setItem('executiveSummaryLang', language);
+                    console.log('Loaded fresh Executive Summary from server');
+                } else {
+                    throw new Error('Fresh fetch failed');
+                }
+            } catch (err) {
+                console.warn('Network fetch failed, falling back to cache:', err);
+                const cachedSummary = localStorage.getItem('executiveSummary');
+                const cachedSummaryLang = localStorage.getItem('executiveSummaryLang');
+                if (cachedSummary && cachedSummaryLang === language) {
+                    setExecutiveSummary(cachedSummary);
+                }
+            } finally {
+                setSummaryLoading(false);
+            }
+        };
+
+        loadSummary();
+    }, [language]);
+
+    // Fetch ratios from Reyes Contractor Group FS file on mount (or static file in production)
+    useEffect(() => {
+        // Priority: Load the static file we just generated (works for both Prod and Dev now)
+        fetch('/data/financial_ratios.json')
+            .then(res => res.json())
+            .then(data => {
+                setFsRatios(data);
+                setLastSync(data.extractedAt ? new Date(data.extractedAt).toLocaleString() : 'Just now');
+                console.log('Loaded financial data from static gen');
+            })
+            .catch(err => {
+                console.warn('Static load failed, trying API...', err);
+                if (!isProduction) {
+                    fetch(`${API_BASE_URL}/api/financial-ratios`)
+                        .then(res => res.json())
+                        .then(data => {
+                            if (data.success && data.data) {
+                                setFsRatios(data.data);
+                            }
+                        })
+                        .catch(e => console.error('API load failed:', e));
+                }
+            });
+    }, [isProduction]);
+
+    const fetchFinancialData = useCallback(async () => {
+        setLoading(true);
+        setSummaryLoading(true);
+
+        try {
+            // Step 1: Sync ratios
+            console.log('Syncing ratios...');
+            let syncData: any = { success: false };
+
+            if (isProduction) {
+                // Production: Reload static data with cache-busting to ensure latest version
+                try {
+                    const response = await fetch(`/data/financial_ratios.json?t=${new Date().getTime()}`);
+                    if (response.ok) {
+                        const data = await response.json();
+                        syncData = { success: true, data };
+                        console.log("Reloaded static data in production");
+                    } else {
+                        throw new Error("Static file missing");
+                    }
+                } catch (e) {
+                    console.error("Static reload failed", e);
+                }
+            } else {
+                // Development: Try live backend
+                try {
+                    const syncResponse = await fetch(`${API_BASE_URL}/api/financial-ratios/sync`);
+                    if (syncResponse.ok) {
+                        syncData = await syncResponse.json();
+                    } else {
+                        throw new Error('Backend unavailable');
+                    }
+                } catch (err) {
+                    console.warn('Backend failed, falling back to static data for Ratios');
+                    // Fallback to static
+                    try {
+                        const response = await fetch('/data/financial_ratios.json');
+                        const data = await response.json();
+                        syncData = { success: true, data };
+                    } catch (e) { console.error("Fallback failed", e); }
+                }
+            }
+
+            if (syncData.success && syncData.data) {
+                setFsRatios(syncData.data);
+                console.log('Ratios loaded from:', syncData.data.source || 'Static File');
+            }
+
+            // Step 2: Generate AI Executive Summary
+            console.log('Generating Executive Summary...');
+            let summaryData: any = { success: false };
+
+            if (isProduction) {
+                // Production: Load static summary with cache-busting
+                try {
+                    const langFile = `/data/executive_summary_${language}.json?t=${new Date().getTime()}`;
+                    const sumResponse = await fetch(langFile);
+                    if (sumResponse.ok) {
+                        const sumJson = await sumResponse.json();
+                        summaryData = { success: true, content: sumJson.content || sumJson.executiveSummary || sumJson };
+                    }
+                } catch (e) {
+                    console.warn('Analysis file reload failed:', e);
+                }
+            } else {
+                // Development: Try backend
+                try {
+                    const summaryResponse = await fetch(`${API_BASE_URL}/api/executive-summary/generate`, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ language })
+                    });
+                    if (summaryResponse.ok) {
+                        summaryData = await summaryResponse.json();
+                    } else {
+                        throw new Error('Backend unavailable');
+                    }
+                } catch (err) {
+                    console.warn('Backend failed, falling back to static data for Summary');
+                    // Fallback to static
+                    try {
+                        const langFile = `/data/executive_summary_${language}.json`;
+                        const sumResponse = await fetch(langFile);
+                        if (sumResponse.ok) {
+                            const sumJson = await sumResponse.json();
+                            summaryData = { success: true, content: sumJson.content || sumJson.executiveSummary || sumJson };
+                        }
+                    } catch (e) {
+                        console.warn('Analysis file fallback failed:', e);
+                    }
+                }
+            }
+
+            if (summaryData.success && summaryData.content) {
+                setExecutiveSummary(summaryData.content);
+                localStorage.setItem('executiveSummary', typeof summaryData.content === 'string' ? summaryData.content : JSON.stringify(summaryData.content));
+                localStorage.setItem('executiveSummaryLang', language);
+            }
+
+            // Step 3: Load Detailed Analysis (Markdown) - Static Only usually sufficient
+            console.log('Loading Detailed Analysis...');
+            let parsedData: any = {};
+            try {
+                const analysisFile = `/data/detailed_analysis_${language}.json?t=${new Date().getTime()}`;
+                const analysisRes = await fetch(analysisFile);
+                if (analysisRes.ok) {
+                    parsedData = await analysisRes.json();
+                }
+            } catch (e) {
+                console.error('Failed to load static analysis:', e);
+            }
+
+            const now = new Date().toLocaleString();
+            if (Object.keys(parsedData).length > 0) {
+                setFinancialData(parsedData);
+                localStorage.setItem(`financialData_${timeframe}_${language}`, JSON.stringify(parsedData));
+                localStorage.setItem(`financialData_${timeframe}_${language}_time`, now);
+            }
+            setLastSync(now);
+
+        } catch (error) {
+            console.error('Sync error:', error);
+        } finally {
+            setTimeout(() => setLoading(false), 500);
+            setSummaryLoading(false);
+        }
+    }, [timeframe, language, t, API_BASE_URL, isProduction]);
+
+    // Initial Load from Cache or Fetch
+    useEffect(() => {
+        const cacheKey = `financialData_${timeframe}_${language}`;
+        const cachedData = localStorage.getItem(cacheKey);
+        const cachedTime = localStorage.getItem(`${cacheKey}_time`);
+
+        // Check if cached summary matches current language
+        const cachedSummaryLang = localStorage.getItem('executiveSummaryLang');
+        const isSummaryStale = cachedSummaryLang !== language;
+
+        if (cachedData && !isSummaryStale) {
+            // Only use cache if BOTH data and summary language match
+            setFinancialData(JSON.parse(cachedData));
+            if (cachedTime) setLastSync(cachedTime);
+
+            // Restore summary from cache to ensure UI consistency
+            const cachedSum = localStorage.getItem('executiveSummary');
+            if (cachedSum) setExecutiveSummary(cachedSum);
+        } else {
+            // Fetch fresh if data missing OR summary language mismatch
+            fetchFinancialData();
+        }
+    }, [timeframe, fetchFinancialData, language]);
+
+
+
+    return (
+        <div className="animate-fade-in" style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
+            <div className="card" style={{ background: 'linear-gradient(to right, var(--bg-card), rgba(59, 130, 246, 0.05))', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                <div>
+                    <h2>{t('financial.title')}</h2>
+                    <p>{t('financial.subtitle')}</p>
+                    <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginTop: '0.5rem', display: 'flex', alignItems: 'center', gap: '12px' }}>
+                        {lastSync ? `${t('financial.lastSync')}: ${lastSync}` : t('financial.notSynced')}
+                        <button
+                            onClick={fetchFinancialData}
+                            disabled={loading}
+                            style={{
+                                padding: '8px 20px',
+                                borderRadius: '8px',
+                                background: loading ? 'var(--bg-secondary)' : 'linear-gradient(135deg, #10b981 0%, #059669 100%)',
+                                border: 'none',
+                                cursor: loading ? 'not-allowed' : 'pointer',
+                                fontSize: '0.9rem',
+                                fontWeight: 600,
+                                color: loading ? 'var(--text-secondary)' : 'white',
+                                boxShadow: loading ? 'none' : '0 4px 12px rgba(16, 185, 129, 0.4)',
+                                transition: 'all 0.3s ease',
+                                display: 'flex',
+                                alignItems: 'center',
+                                gap: '6px'
+                            }}
+                            onMouseEnter={(e) => !loading && (e.currentTarget.style.transform = 'scale(1.05)')}
+                            onMouseLeave={(e) => (e.currentTarget.style.transform = 'scale(1)')}
+                        >
+                            <span style={{ fontSize: '1.1rem' }}>{loading ? '⏳' : '🔄'}</span>
+                            {loading ? t('financial.analyzing') : t('financial.syncNow')}
+                        </button>
+                    </div>
+                </div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
+                    <span style={{ fontSize: '0.875rem', color: timeframe === 'yearly' ? 'var(--text-primary)' : 'var(--text-secondary)' }}>{t('financial.yearly')}</span>
+                    <Switch.Root checked={timeframe === 'monthly'} onCheckedChange={(c) => setTimeframe(c ? 'monthly' : 'yearly')} style={{ width: 42, height: 25, backgroundColor: 'var(--bg-secondary)', borderRadius: '9999px', position: 'relative', border: '1px solid var(--border-color)', cursor: 'pointer' }}>
+                        <Switch.Thumb style={{ display: 'block', width: 21, height: 21, backgroundColor: 'var(--accent-primary)', borderRadius: '9999px', transition: 'transform 100ms', transform: timeframe === 'monthly' ? 'translateX(19px)' : 'translateX(2px)' }} />
+                    </Switch.Root>
+                    <span style={{ fontSize: '0.875rem', color: timeframe === 'monthly' ? 'var(--text-primary)' : 'var(--text-secondary)' }}>{t('financial.monthly')}</span>
+                </div>
+            </div>
+
+            {loading && (
+                <div className="card" style={{ textAlign: 'center', padding: '1.5rem', position: 'relative', overflow: 'hidden' }}>
+                    <div style={{ marginBottom: '0.75rem', fontSize: '1rem', fontWeight: 600, color: 'var(--accent-primary)' }}>
+                        {t('financial.syncing')}...
+                    </div>
+                </div>
+            )}
+
+            {!loading && timeframe === 'yearly' && (financialData || fsRatios) && (
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+                    {/* Snapshots */}
+                    {financialData.companySnapshot && (
+                        <div className="card" style={{ background: 'linear-gradient(135deg, var(--bg-card) 0%, rgba(59, 130, 246, 0.1) 100%)' }}>
+                            <h3 style={{ marginBottom: '1rem', color: 'var(--accent-primary)' }}>📊 Snapshot - FY {financialData.companySnapshot.fiscalYear}</h3>
+                            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '1rem' }}>
+                                <SnapshotCard label="Revenue" value={`$${(financialData.companySnapshot.totalRevenue / 1000000).toFixed(2)}M`} />
+                                <SnapshotCard label="Net Income" value={`$${(financialData.companySnapshot.netIncome / 1000000).toFixed(2)}M`} />
+                                <SnapshotCard label="Assets" value={`$${(financialData.companySnapshot.totalAssets / 1000000).toFixed(2)}M`} />
+                                <SnapshotCard label="Equity" value={`$${(financialData.companySnapshot.totalEquity / 1000000).toFixed(2)}M`} />
+                            </div>
+                        </div>
+                    )}
+
+                    {/* Integrated Financial Ratios Section */}
+                    {fsRatios && (
+                        <FinancialRatiosSection fsRatios={fsRatios} />
+                    )}
+
+                    {/* NEW: Industry Specific Measures Section */}
+                    <IndustryMeasuresSection t={t} />
+
+                    {/* AI Generated Categories */}
+                    {financialData.ratioCategories?.map((cat: RatioCategory, idx: number) => (
+                        <div key={idx} className="card">
+                            <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
+                                <span style={{ fontSize: '1.25rem' }}>{getCategoryIcon(cat.category)}</span>
+                                <h3 style={{ margin: 0 }}>{cat.category}</h3>
+                            </div>
+                            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1rem' }}>
+                                {cat.ratios.map((ratio, rIdx) => (
+                                    <div key={rIdx} style={{ background: 'var(--bg-secondary)', padding: '1rem', borderRadius: '8px' }}>
+                                        <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.5rem' }}>
+                                            <div style={{ fontWeight: 600 }}>{ratio.name}</div>
+                                            <StatusBadge status={ratio.status} t={t} />
+                                        </div>
+                                        <div style={{ display: 'flex', gap: '1rem', marginBottom: '0.5rem' }}>
+                                            <div>
+                                                <div style={{ fontSize: '0.7rem' }}>Actual</div>
+                                                <div style={{ fontWeight: 700, color: 'var(--accent-primary)' }}>{formatRatioValue(ratio.value, ratio.name)}</div>
+                                            </div>
+                                            <div>
+                                                <div style={{ fontSize: '0.7rem' }}>Industry</div>
+                                                <div>{formatRatioValue(ratio.industryBenchmark, ratio.name)}</div>
+                                            </div>
+                                        </div>
+                                        <div style={{ fontSize: '0.8rem', opacity: 0.8 }}>{ratio.interpretation}</div>
+                                    </div>
+                                ))}
+                            </div>
+                        </div>
+                    ))}
+
+                    {/* Narrative Analysis */}
+                    {financialData.overallAnalysis && (
+                        <div className="card">
+                            <h3>📈 Summary Analysis</h3>
+                            <div className="markdown-body">
+                                <ReactMarkdown remarkPlugins={[remarkGfm]}>{financialData.overallAnalysis}</ReactMarkdown>
+                            </div>
+                        </div>
+                    )}
+
+                    {/* Executive Summary - Dynamic AI Generated */}
+                    {(fsRatios || executiveSummary) && (
+                        <div className="card" style={{ borderLeft: '4px solid var(--accent-primary)' }}>
+                            <h3 style={{ color: 'var(--accent-primary)', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                                📋 {language === 'es' ? 'Resumen Ejecutivo' : 'Executive Summary'}
+                                {fsRatios?.asOf && <span style={{ fontSize: '0.75rem', fontWeight: 400, opacity: 0.7 }}>({fsRatios.asOf})</span>}
+                                {summaryLoading && <span style={{ fontSize: '0.75rem', color: 'var(--accent-secondary)' }}>🔄 {language === 'es' ? 'Generando...' : 'Generating...'}</span>}
+                            </h3>
+                            <div className="markdown-body" style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
+                                {executiveSummary ? (
+                                    typeof executiveSummary === 'string' && executiveSummary.startsWith('{') ? (
+                                        // It's a JSON string, parse it
+                                        (() => {
+                                            try {
+                                                const parsed = JSON.parse(executiveSummary);
+                                                return parsed.sections ? (
+                                                    <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+                                                        {parsed.sections.map((sec: any, idx: number) => (
+                                                            <div key={idx}>
+                                                                <h4 style={{ color: 'var(--text-primary)', marginBottom: '0.5rem', fontWeight: 600 }}>{sec.title}</h4>
+                                                                <p style={{ margin: 0, lineHeight: 1.6 }}>{sec.content}</p>
+                                                            </div>
+                                                        ))}
+                                                    </div>
+                                                ) : <ReactMarkdown remarkPlugins={[remarkGfm]}>{executiveSummary}</ReactMarkdown>;
+                                            } catch {
+                                                return <ReactMarkdown remarkPlugins={[remarkGfm]}>{executiveSummary}</ReactMarkdown>;
+                                            }
+                                        })()
+                                    ) : (
+                                        typeof executiveSummary === 'object' ? (
+                                            // It's already an object
+                                            <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+                                                {(executiveSummary as any).sections?.map((sec: any, idx: number) => (
+                                                    <div key={idx}>
+                                                        <h4 style={{ color: 'var(--text-primary)', marginBottom: '0.5rem', fontWeight: 600 }}>{sec.title}</h4>
+                                                        <p style={{ margin: 0, lineHeight: 1.6 }}>{sec.content}</p>
+                                                    </div>
+                                                ))}
+                                            </div>
+                                        ) : (
+                                            // Fallback string
+                                            <ReactMarkdown remarkPlugins={[remarkGfm]}>{executiveSummary as string}</ReactMarkdown>
+                                        )
+                                    )
+                                ) : summaryLoading ? (
+                                    <div style={{ textAlign: 'center', padding: '2rem', opacity: 0.7 }}>
+                                        <div style={{ fontSize: '2rem', marginBottom: '1rem' }}>🤖</div>
+                                        <p>{language === 'es' ? 'Generando resumen ejecutivo con IA...' : 'Generating AI executive summary...'}</p>
+                                        <p style={{ fontSize: '0.75rem' }}>{language === 'es' ? 'Esto puede tomar unos segundos' : 'This may take a few seconds'}</p>
+                                    </div>
+                                ) : (
+                                    <p style={{ fontStyle: 'italic', opacity: 0.7 }}>
+                                        {language === 'es'
+                                            ? 'Haga clic en "Sincronizar" para generar el resumen ejecutivo con IA basado en los datos financieros más recientes.'
+                                            : 'Click "Sync" to generate the AI executive summary based on the latest financial data.'}
+                                    </p>
+                                )}
+                            </div>
+                            {fsRatios?.source && (
+                                <div style={{ marginTop: '1rem', fontSize: '0.7rem', color: 'var(--text-secondary)', opacity: 0.5 }}>
+                                    📁 {language === 'es' ? 'Fuente' : 'Source'}: {fsRatios.source}
+                                </div>
+                            )}
+                        </div>
+                    )}
+                </div>
+            )}
+        </div>
+    );
+}
+

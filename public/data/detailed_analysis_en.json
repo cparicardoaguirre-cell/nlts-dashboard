@@ -1,0 +1,240 @@
+{
+  "companySnapshot": {
+    "totalRevenue": 18522372,
+    "netIncome": 1412847,
+    "totalAssets": 11684103,
+    "totalEquity": 5167618,
+    "fiscalYear": "2024"
+  },
+  "ratioCategories": [
+    {
+      "category": "Liquidity Ratios",
+      "description": "Measures the company's ability to cover short-term obligations. While the ratios appear healthy on the surface, the composition of assets reveals underlying cash flow issues.",
+      "ratios": [
+        {
+          "name": "Current Ratio",
+          "formula": "Current Assets / Current Liabilities",
+          "value": 1.64,
+          "industryBenchmark": 1.35,
+          "variance": 21.48,
+          "status": "above",
+          "interpretation": "The company has $1.64 in current assets for every $1.00 of liability [1]. However, this is inflated by high Accounts Receivable and Contract Assets (unbilled revenue), which comprise 87% of current assets, indicating liquidity is tied up in operations rather than cash [2]."
+        },
+        {
+          "name": "Quick Ratio",
+          "formula": "(Current Assets - Inventory) / Current Liabilities",
+          "value": 1.64,
+          "industryBenchmark": 1.1,
+          "variance": 49.09,
+          "status": "above",
+          "interpretation": "Since the balance sheet records $0 in Inventory [1], the Quick Ratio mirrors the Current Ratio. However, if 'Contract Assets' ($2.0M) are treated as illiquid inventory-like items, the adjusted quick ratio would be lower, reflecting the difficulty in converting unbilled work to cash [2]."
+        },
+        {
+          "name": "Cash Ratio",
+          "formula": "Cash & Equivalents / Current Liabilities",
+          "value": 0.13,
+          "industryBenchmark": 0.3,
+          "variance": -56.66,
+          "status": "below",
+          "interpretation": "The company holds only $0.13 in cash for every dollar of current liabilities [1]. This indicates a severe cash crunch and heavy reliance on the line of credit ($2.9M) to fund daily operations [1]. "
+        },
+        {
+          "name": "Working Capital",
+          "formula": "Current Assets - Current Liabilities",
+          "value": 3902041,
+          "industryBenchmark": 0,
+          "variance": 0,
+          "status": "above",
+          "interpretation": "Positive working capital of $3.9M suggests solvency [1]. However, the quality of this capital is poor, as it is largely composed of receivables ($7.0M) and unbilled assets ($2.0M) rather than liquid funds [3]."
+        }
+      ]
+    },
+    {
+      "category": "Profitability Ratios",
+      "description": "Demonstrates strong operational efficiency and high margins, though these 'paper profits' are not translating into immediate cash flow.",
+      "ratios": [
+        {
+          "name": "Gross Profit Margin",
+          "formula": "Gross Profit / Contract Revenue × 100",
+          "value": 23.49,
+          "industryBenchmark": 17,
+          "variance": 38.17,
+          "status": "above",
+          "interpretation": "A margin of 23.49% ($3.98M / $16.97M) is significantly higher than the conservative industry standard of 15-19% [4][5]. This high margin may be inflating tax liabilities on uncollected income [4]."
+        },
+        {
+          "name": "Operating Profit Margin",
+          "formula": "Operating Income / Total Revenue × 100",
+          "value": 10.77,
+          "industryBenchmark": 5.5,
+          "variance": 95.81,
+          "status": "above",
+          "interpretation": "Operating income of $1.99M indicates strong management of direct costs and G&A [5]. The company is operationally efficient but financially strained by cash cycles."
+        },
+        {
+          "name": "Net Profit Margin",
+          "formula": "Net Income / Total Revenue × 100",
+          "value": 7.63,
+          "industryBenchmark": 3.5,
+          "variance": 118,
+          "status": "above",
+          "interpretation": "A net margin of 7.63% is excellent for construction [6]. However, this profit is largely 'on paper' due to revenue recognition policies (ASC 606), creating a tax liability without the corresponding cash inflow [7]."
+        },
+        {
+          "name": "Return on Assets (ROA)",
+          "formula": "Net Income / Total Assets × 100",
+          "value": 12.09,
+          "industryBenchmark": 6.5,
+          "variance": 86,
+          "status": "above",
+          "interpretation": "Efficient use of assets to generate profit ($1.4M Income / $11.6M Assets) [1]. High asset turnover is driving this strong return."
+        },
+        {
+          "name": "Return on Equity (ROE)",
+          "formula": "Net Income / Shareholders' Equity × 100",
+          "value": 27.34,
+          "industryBenchmark": 15,
+          "variance": 82.26,
+          "status": "above",
+          "interpretation": "Shareholders are seeing a very high return of 27.34% [8], driven by substantial net income and a relatively leveraged capital structure."
+        },
+        {
+          "name": "EBITDA Margin",
+          "formula": "EBITDA / Total Revenue × 100",
+          "value": 9.99,
+          "industryBenchmark": 8,
+          "variance": 24.87,
+          "status": "above",
+          "interpretation": "EBITDA of $1.85M (Net Income $1.41M + Interest $0.26M + D&A $0.17M) indicates healthy core earnings potential before financial structuring effects [5][6]."
+        }
+      ]
+    },
+    {
+      "category": "Leverage / Solvency Ratios",
+      "description": "Indicates increasing reliance on debt, particularly the line of credit, to finance the gap between payables and receivables.",
+      "ratios": [
+        {
+          "name": "Debt-to-Equity Ratio",
+          "formula": "Total Liabilities / Shareholders' Equity",
+          "value": 1.26,
+          "industryBenchmark": 1.5,
+          "variance": -16,
+          "status": "at",
+          "interpretation": "At 1.26, the leverage is acceptable ($6.5M Liab / $5.1M Equity) [1][8]. However, the debt composition is heavily weighted toward short-term credit lines ($2.9M) rather than long-term financing [1]."
+        },
+        {
+          "name": "Debt-to-Assets Ratio",
+          "formula": "Total Liabilities / Total Assets",
+          "value": 0.56,
+          "industryBenchmark": 0.6,
+          "variance": -6.66,
+          "status": "at",
+          "interpretation": "Creditors fund 56% of the company's assets [1]. This is standard for the industry but risky given the negative cash flow."
+        },
+        {
+          "name": "Interest Coverage Ratio",
+          "formula": "EBIT / Interest Expense",
+          "value": 7.5,
+          "industryBenchmark": 5,
+          "variance": 50,
+          "status": "above",
+          "interpretation": "The company generates $7.50 in operating earnings for every dollar of interest expense [5]. Ideally safe, but payment of interest ($266k) drains cash when operating cash flow is negative."
+        },
+        {
+          "name": "Equity Multiplier",
+          "formula": "Total Assets / Shareholders' Equity",
+          "value": 2.26,
+          "industryBenchmark": 2.5,
+          "variance": -9.6,
+          "status": "at",
+          "interpretation": "Indicates that the company is using a moderate amount of leverage to finance asset growth [1][8]."
+        }
+      ]
+    },
+    {
+      "category": "Efficiency Ratios",
+      "description": "Highlights the critical operational bottleneck: collections. The company builds fast but collects slow.",
+      "ratios": [
+        {
+          "name": "Asset Turnover",
+          "formula": "Revenue / Average Total Assets",
+          "value": 1.97,
+          "industryBenchmark": 2,
+          "variance": -1.5,
+          "status": "at",
+          "interpretation": "The company generates nearly $2 in revenue for every dollar of assets, showing efficient asset utilization [5][9]."
+        },
+        {
+          "name": "Inventory Turnover",
+          "formula": "COGS / Average Inventory",
+          "value": 0,
+          "industryBenchmark": 0,
+          "variance": 0,
+          "status": "at",
+          "interpretation": "Not applicable as the company reports $0 Inventory on the Balance Sheet, utilizing Contract Assets instead [1]."
+        },
+        {
+          "name": "Days Sales Outstanding (DSO)",
+          "formula": "(Average AR / Revenue) * 365",
+          "value": 112.5,
+          "industryBenchmark": 60,
+          "variance": 87.5,
+          "status": "above",
+          "interpretation": "CRITICAL: It takes 112 days to collect payment. This is double the industry norm and the primary driver of the cash flow crisis. AR averaged ~$5.7M against $18.5M revenue [1][9]."
+        },
+        {
+          "name": "Days Payable Outstanding (DPO)",
+          "formula": "(Accounts Payable / COGS) * 365",
+          "value": 51.47,
+          "industryBenchmark": 45,
+          "variance": 14.37,
+          "status": "at",
+          "interpretation": "The company pays suppliers in ~51 days [1]. The gap between paying suppliers (51 days) and collecting from clients (112 days) creates a massive cash deficit that the line of credit must bridge."
+        },
+        {
+          "name": "Accounts Receivable Turnover",
+          "formula": "Revenue / Average Accounts Receivable",
+          "value": 3.24,
+          "industryBenchmark": 6,
+          "variance": -46,
+          "status": "below",
+          "interpretation": "Receivables turn over only 3.2 times a year, indicating slow collection cycles and potential issues with retainage recovery [3]."
+        }
+      ]
+    },
+    {
+      "category": "Cash Flow Ratios",
+      "description": "The most alarming category. Despite high profitability, cash flow is deeply negative, confirming the 'Success Trap' diagnosis.",
+      "ratios": [
+        {
+          "name": "Operating Cash Flow Ratio",
+          "formula": "Operating Cash Flow / Current Liabilities",
+          "value": -0.24,
+          "industryBenchmark": 0.2,
+          "variance": -220,
+          "status": "below",
+          "interpretation": "Negative operating cash flow of ($1.45M) means the company cannot cover current liabilities with generated cash [10]. It is relying entirely on financing to survive."
+        },
+        {
+          "name": "Free Cash Flow",
+          "formula": "Operating Cash Flow - Capital Expenditures",
+          "value": -1802831,
+          "industryBenchmark": 0,
+          "variance": 0,
+          "status": "below",
+          "interpretation": "The company burned $1.8M in cash after investments. This was funded by increasing the line of credit by a net of ~$2.9M [10]."
+        },
+        {
+          "name": "Cash Flow to Debt Ratio",
+          "formula": "Operating Cash Flow / Total Debt",
+          "value": -0.42,
+          "industryBenchmark": 0.2,
+          "variance": -310,
+          "status": "below",
+          "interpretation": "Negative ratio confirms the company generated no cash to service its $3.5M in debt obligations during 2024, forcing debt rollover or expansion [10]."
+        }
+      ]
+    }
+  ],
+  "overallAnalysis": "Reyes Contractor Group exhibits the classic symptoms of the 'Success Trap' identified in the strategic analysis [11]. The company is highly profitable on paper with a Net Profit Margin of 7.63% and ROE of 27.34%, driven by strong revenue growth to $18.5M. However, this growth is unfunded. The 112-day collection period (DSO) versus the 51-day payment period (DPO) has created a massive liquidity gap, resulting in negative Operating Cash Flow of ($1.45M) [2]. The company is effectively financing its clients' projects, evidenced by the $7.0M in Receivables and $2.0M in Contract Assets [3]. To stay afloat, they have maxed out lines of credit ($2.9M balance) [1]. Immediate strategic action is required to accelerate collections, reduce 'Underbillings' (Contract Assets), and implement the tax strategies (Reg. 8692) discussed to prevent tax payments from further draining liquidity [4]."
+}

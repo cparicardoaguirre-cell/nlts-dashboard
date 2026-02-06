@@ -1,0 +1,240 @@
+{
+  "companySnapshot": {
+    "totalRevenue": 18522372,
+    "netIncome": 1412847,
+    "totalAssets": 11684103,
+    "totalEquity": 5167618,
+    "fiscalYear": "2024"
+  },
+  "ratioCategories": [
+    {
+      "category": "Liquidity Ratios",
+      "description": "Evalúa la capacidad de la empresa para cumplir con sus obligaciones a corto plazo.",
+      "ratios": [
+        {
+          "name": "Current Ratio (Razón Corriente)",
+          "formula": "Activos Corrientes / Pasivos Corrientes",
+          "value": 1.64,
+          "industryBenchmark": 1.5,
+          "variance": 9.33,
+          "status": "above",
+          "interpretation": "Con $9.98M en activos corrientes contra $6.08M en pasivos [1], la empresa muestra una cobertura saludable a corto plazo, superando el punto de referencia estándar de 1.5."
+        },
+        {
+          "name": "Quick Ratio (Prueba Ácida)",
+          "formula": "(Activos Corrientes - Activos del Contrato) / Pasivos Corrientes",
+          "value": 1.31,
+          "industryBenchmark": 1.2,
+          "variance": 9.17,
+          "status": "above",
+          "interpretation": "Al excluir los $2.0M de 'Contract Assets' (equivalente a inventario/WIP) [1], la empresa mantiene capacidad de pago, aunque depende fuertemente de las cuentas por cobrar."
+        },
+        {
+          "name": "Cash Ratio (Razón de Efectivo)",
+          "formula": "Efectivo / Pasivos Corrientes",
+          "value": 0.13,
+          "industryBenchmark": 0.25,
+          "variance": -48,
+          "status": "below",
+          "interpretation": "Con solo $818k en efectivo [1] frente a $6.08M en deuda corriente, la liquidez inmediata es baja, confirmando la 'crisis de liquidez' mencionada en las reuniones estratégicas [2]."
+        },
+        {
+          "name": "Working Capital (Capital de Trabajo)",
+          "formula": "Activos Corrientes - Pasivos Corrientes",
+          "value": 3902041,
+          "industryBenchmark": 2000000,
+          "variance": 95.1,
+          "status": "above",
+          "interpretation": "Un capital de trabajo de $3.9M [1] es robusto para fianzas, pero gran parte está atrapado en cuentas por cobrar ($7.0M) [3], no en efectivo."
+        }
+      ]
+    },
+    {
+      "category": "Profitability Ratios",
+      "description": "Mide la capacidad de la empresa para generar ganancias en relación con sus ingresos y costos.",
+      "ratios": [
+        {
+          "name": "Gross Profit Margin",
+          "formula": "(Beneficio Bruto / Ingresos de Contratos) * 100",
+          "value": 23.49,
+          "industryBenchmark": 19,
+          "variance": 23.63,
+          "status": "above",
+          "interpretation": "El margen bruto de $3.98M sobre $16.97M [4] es excelente (23.5%), superando el estándar conservador del 15-19% discutido en las estrategias fiscales [5]."
+        },
+        {
+          "name": "Operating Profit Margin",
+          "formula": "(Ingreso Operativo / Ingreso Total) * 100",
+          "value": 10.77,
+          "industryBenchmark": 6,
+          "variance": 79.5,
+          "status": "above",
+          "interpretation": "El ingreso operativo de $1.99M [4] demuestra una fuerte eficiencia operativa antes de intereses e impuestos, muy por encima del promedio industrial."
+        },
+        {
+          "name": "Net Profit Margin",
+          "formula": "(Ingreso Neto / Ingreso Total) * 100",
+          "value": 7.63,
+          "industryBenchmark": 3.5,
+          "variance": 118,
+          "status": "above",
+          "interpretation": "Un margen neto de 7.6% ($1.4M) [6] es excepcionalmente alto para construcción, confirmando que es una 'máquina de hacer dinero' en papel [7]."
+        },
+        {
+          "name": "Return on Assets (ROA)",
+          "formula": "(Ingreso Neto / Activos Totales) * 100",
+          "value": 12.09,
+          "industryBenchmark": 7,
+          "variance": 72.71,
+          "status": "above",
+          "interpretation": "Retorno sobre activos de $11.6M [1] indica un uso eficiente de los recursos para generar beneficios."
+        },
+        {
+          "name": "Return on Equity (ROE)",
+          "formula": "(Ingreso Neto / Patrimonio) * 100",
+          "value": 27.34,
+          "industryBenchmark": 15,
+          "variance": 82.27,
+          "status": "above",
+          "interpretation": "Un retorno del 27% sobre el patrimonio de $5.1M [8] es muy atractivo para los accionistas, aunque impulsado por el apalancamiento."
+        },
+        {
+          "name": "EBITDA Margin",
+          "formula": "(EBITDA / Ingreso Total) * 100",
+          "value": 9.99,
+          "industryBenchmark": 8,
+          "variance": 24.88,
+          "status": "above",
+          "interpretation": "EBITDA aproximado de $1.85M (Neto + Interés $266k + Depreciación $171k) [4] muestra una sólida generación de caja operativa potencial."
+        }
+      ]
+    },
+    {
+      "category": "Leverage / Solvency Ratios",
+      "description": "Evalúa el nivel de endeudamiento y la capacidad de cumplir con obligaciones a largo plazo.",
+      "ratios": [
+        {
+          "name": "Debt-to-Equity Ratio",
+          "formula": "Pasivos Totales / Patrimonio",
+          "value": 1.26,
+          "industryBenchmark": 1.5,
+          "variance": -16,
+          "status": "at",
+          "interpretation": "Con $6.5M en pasivos [8] y $5.1M en patrimonio, la empresa mantiene un nivel de deuda saludable y manejable bajo el estándar de 1.5."
+        },
+        {
+          "name": "Debt-to-Assets Ratio",
+          "formula": "Pasivos Totales / Activos Totales",
+          "value": 0.56,
+          "industryBenchmark": 0.6,
+          "variance": -6.67,
+          "status": "at",
+          "interpretation": "El 56% de los activos están financiados con deuda, lo cual es estándar y aceptable para la industria de la construcción."
+        },
+        {
+          "name": "Interest Coverage Ratio",
+          "formula": "EBIT / Gasto de Interés",
+          "value": 7.5,
+          "industryBenchmark": 3,
+          "variance": 150,
+          "status": "above",
+          "interpretation": "La empresa genera $1.99M en EBIT para cubrir $266k de intereses [4], indicando una capacidad excelente para pagar su deuda financiera."
+        },
+        {
+          "name": "Equity Multiplier",
+          "formula": "Activos Totales / Patrimonio",
+          "value": 2.26,
+          "industryBenchmark": 2.5,
+          "variance": -9.6,
+          "status": "at",
+          "interpretation": "Indica que los activos son 2.26 veces el patrimonio, mostrando un apalancamiento financiero moderado."
+        }
+      ]
+    },
+    {
+      "category": "Efficiency Ratios",
+      "description": "Mide cuán eficientemente la empresa utiliza sus activos y gestiona sus pasivos.",
+      "ratios": [
+        {
+          "name": "Asset Turnover",
+          "formula": "Ingresos Totales / Activos Totales Promedio",
+          "value": 1.59,
+          "industryBenchmark": 1.8,
+          "variance": -11.67,
+          "status": "below",
+          "interpretation": "Genera $1.59 por cada dólar en activos. Ligeramente bajo debido a la alta acumulación de cuentas por cobrar en el activo."
+        },
+        {
+          "name": "Inventory Turnover (Contract Assets)",
+          "formula": "COGS / Activos del Contrato (WIP)",
+          "value": 6.48,
+          "industryBenchmark": 8,
+          "variance": -19,
+          "status": "below",
+          "interpretation": "Usando Contract Assets ($2.0M) [1] como proxy de inventario WIP. La rotación es lenta, indicando dinero atascado en obra ejecutada no facturada."
+        },
+        {
+          "name": "Days Sales Outstanding (DSO)",
+          "formula": "(Cuentas por Cobrar Total / Ingresos Totales) * 365",
+          "value": 138.5,
+          "industryBenchmark": 60,
+          "variance": 130.83,
+          "status": "below",
+          "interpretation": "CRÍTICO. Tardan 138 días en cobrar (AR total $7.0M) [3]. Esto confirma el problema de flujo de efectivo y financiamiento a clientes [9]."
+        },
+        {
+          "name": "Days Payable Outstanding (DPO)",
+          "formula": "(Cuentas por Pagar / COGS) * 365",
+          "value": 51.5,
+          "industryBenchmark": 45,
+          "variance": 14.44,
+          "status": "at",
+          "interpretation": "Pagan a proveedores en ~51 días [1], lo cual es razonable, pero mucho más rápido de lo que cobran (138 días), creando un hueco de efectivo."
+        },
+        {
+          "name": "Accounts Receivable Turnover",
+          "formula": "Ingresos / Cuentas por Cobrar Promedio",
+          "value": 2.63,
+          "industryBenchmark": 6,
+          "variance": -56.17,
+          "status": "below",
+          "interpretation": "La rotación de cuentas por cobrar es extremadamente lenta, rotando menos de 3 veces al año."
+        }
+      ]
+    },
+    {
+      "category": "Cash Flow Ratios",
+      "description": "Analiza la posición de efectivo real frente a las obligaciones y operaciones.",
+      "ratios": [
+        {
+          "name": "Operating Cash Flow Ratio",
+          "formula": "Flujo de Caja Operativo / Pasivos Corrientes",
+          "value": -0.24,
+          "industryBenchmark": 0.15,
+          "variance": -260,
+          "status": "below",
+          "interpretation": "ALERTA ROJA. Flujo operativo negativo de ($1.45M) [10] frente a pasivos corrientes. La empresa no cubre deuda a corto plazo con efectivo generado."
+        },
+        {
+          "name": "Free Cash Flow",
+          "formula": "Flujo de Caja Operativo - CapEx",
+          "value": -1802831,
+          "industryBenchmark": 0,
+          "variance": 0,
+          "status": "below",
+          "interpretation": "Flujo de caja libre negativo de $1.8M [10]. La empresa está quemando efectivo para sostener operaciones y adquirir activos fijos."
+        },
+        {
+          "name": "Cash Flow to Debt Ratio",
+          "formula": "Flujo de Caja Operativo / Deuda Total",
+          "value": -0.22,
+          "industryBenchmark": 0.2,
+          "variance": -210,
+          "status": "below",
+          "interpretation": "La capacidad de pagar la deuda total con flujo de caja interno es inexistente en este periodo debido al flujo operativo negativo."
+        }
+      ]
+    }
+  ],
+  "overallAnalysis": "Reyes Contractor Group presenta el clásico perfil de la 'Trampa del Éxito' en construcción [11]. Financieramente es muy sólida en rentabilidad (Margen Neto 7.6%) y patrimonio ($5.1M), lo que facilita la obtención de fianzas. Sin embargo, sufre una crisis severa de flujo de caja (Operating Cash Flow negativo de $1.4M) provocada por un ciclo de conversión de efectivo roto: tardan 138 días en cobrar (DSO) pero pagan en 51 días (DPO). La liquidez real depende excesivamente de la línea de crédito ($2.9M) y del cobro futuro de $7M en cuentas por cobrar [3]. La implementación del Método Alterno es vital para no agravar esta iliquidez pagando impuestos sobre dinero no cobrado."
+}

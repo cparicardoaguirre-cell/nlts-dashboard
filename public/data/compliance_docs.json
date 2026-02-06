@@ -1,0 +1,139 @@
+{
+  "success": true,
+  "documents": {
+    "Construction Backlog (WOH)": [
+      {
+        "filename": "WOH RCG 10 31 2025.pdf",
+        "path": "D:\\Reyes Contractor\\WoH\\WOH RCG 10 31 2025.pdf",
+        "documentType": "pdf",
+        "modifiedAt": "2026-01-12T01:25:08.016234",
+        "createdAt": "2026-01-12T01:25:08.033607",
+        "size": 38114,
+        "lastModifiedFormatted": "2026-01-12 01:25",
+        "documentPeriodDate": null,
+        "documentPeriodFormatted": "2025"
+      },
+      {
+        "filename": "WOH RCG 12 31 2024.pdf",
+        "path": "D:\\Reyes Contractor\\WoH\\WOH RCG 12 31 2024.pdf",
+        "documentType": "pdf",
+        "modifiedAt": "2026-01-12T01:24:26.323846",
+        "createdAt": "2026-01-12T01:24:26.342768",
+        "size": 39913,
+        "lastModifiedFormatted": "2026-01-12 01:24",
+        "documentPeriodDate": null,
+        "documentPeriodFormatted": "2024"
+      },
+      {
+        "filename": "8692_reglamento_de_contratos_a_largo_plazo.pdf",
+        "path": "D:\\Reyes Contractor\\8692_reglamento_de_contratos_a_largo_plazo.pdf",
+        "documentType": "pdf",
+        "modifiedAt": "2026-01-09T22:09:55.871507",
+        "createdAt": "2026-01-09T22:09:22.039248",
+        "size": 822096,
+        "lastModifiedFormatted": "2026-01-09 22:09",
+        "documentPeriodDate": null,
+        "documentPeriodFormatted": "Unknown"
+      },
+      {
+        "filename": "WOH RCG 10.31.25.xlsx",
+        "path": "D:\\Reyes Contractor\\WoH\\WOH RCG 10.31.25.xlsx",
+        "documentType": "xlsx",
+        "modifiedAt": "2025-12-24T19:57:43.722499",
+        "createdAt": "2025-12-24T19:57:43.575329",
+        "size": 42045,
+        "lastModifiedFormatted": "2025-12-24 19:57",
+        "documentPeriodDate": null,
+        "documentPeriodFormatted": "Unknown"
+      }
+    ],
+    "Project Matrix": [
+      {
+        "filename": "12-09 An\u00e1lisis Estrat\u00e9gico de Operaciones y Finanzas para Proyectos de Construcci\u00f3n-Highlights.docx",
+        "path": "D:\\Reyes Contractor\\Consultoria de CPA Aguirre\\12-09 An\u00e1lisis Estrat\u00e9gico de Operaciones y Finanzas para Proyectos de Construcci\u00f3n-Highlights.docx",
+        "documentType": "docx",
+        "modifiedAt": "2025-12-13T07:28:31.375701",
+        "createdAt": "2025-12-13T07:28:30.889747",
+        "size": 14613,
+        "lastModifiedFormatted": "2025-12-13 07:28",
+        "documentPeriodDate": null,
+        "documentPeriodFormatted": "Unknown"
+      }
+    ],
+    "Financial Statements": [
+      {
+        "filename": "Reyes Contractor Group - Audited FS 12.31.2024 stamped and signed.pdf",
+        "path": "D:\\Reyes Contractor\\Financial Statements\\Reyes Contractor Group - Audited FS 12.31.2024 stamped and signed.pdf",
+        "documentType": "pdf",
+        "modifiedAt": "2025-12-24T19:53:57.580318",
+        "createdAt": "2025-12-24T19:53:56.756248",
+        "size": 580754,
+        "lastModifiedFormatted": "2025-12-24 19:53",
+        "documentPeriodDate": null,
+        "documentPeriodFormatted": "2024"
+      },
+      {
+        "filename": "ESTADO FINANCIERO AUDITADO DIC 31, 2021 Y 2020.pdf",
+        "path": "D:\\Reyes Contractor\\Financial Statements\\ESTADO FINANCIERO AUDITADO DIC 31, 2021 Y 2020.pdf",
+        "documentType": "pdf",
+        "modifiedAt": "2025-12-24T19:53:51.792233",
+        "createdAt": "2025-12-24T19:53:50.662137",
+        "size": 678379,
+        "lastModifiedFormatted": "2025-12-24 19:53",
+        "documentPeriodDate": null,
+        "documentPeriodFormatted": "2021"
+      }
+    ],
+    "Audit Reports": [
+      {
+        "filename": "Reyes Contractor Group Audit 2023 Financials.pdf",
+        "path": "D:\\Reyes Contractor\\Financial Statements\\Reyes Contractor Group Audit 2023 Financials.pdf",
+        "documentType": "pdf",
+        "modifiedAt": "2025-12-24T19:55:11.236808",
+        "createdAt": "2025-12-24T19:55:10.470243",
+        "size": 1562915,
+        "lastModifiedFormatted": "2025-12-24 19:55",
+        "documentPeriodDate": null,
+        "documentPeriodFormatted": "2023"
+      },
+      {
+        "filename": "Reyes Contractor Group Audit 2022.pdf",
+        "path": "D:\\Reyes Contractor\\Financial Statements\\Reyes Contractor Group Audit 2022.pdf",
+        "documentType": "pdf",
+        "modifiedAt": "2025-12-24T19:54:53.433414",
+        "createdAt": "2025-12-24T19:54:53.095023",
+        "size": 696769,
+        "lastModifiedFormatted": "2025-12-24 19:54",
+        "documentPeriodDate": null,
+        "documentPeriodFormatted": "2022"
+      }
+    ],
+    "Tax Returns": [
+      {
+        "filename": "2023 - Planilla Corporativa REYES CONTRACTOR GROUP INC.pdf",
+        "path": "D:\\Reyes Contractor\\Planillas\\2023 - Planilla Corporativa REYES CONTRACTOR GROUP INC.pdf",
+        "documentType": "pdf",
+        "modifiedAt": "2025-12-24T19:54:17.085979",
+        "createdAt": "2025-12-24T19:54:16.131264",
+        "size": 843533,
+        "lastModifiedFormatted": "2025-12-24 19:54",
+        "documentPeriodDate": null,
+        "documentPeriodFormatted": "2023"
+      }
+    ],
+    "Corporate Documents": [
+      {
+        "filename": "REYES CONSTRUCTION GORUP - 2022 CORPORATE TAX.pdf",
+        "path": "D:\\Reyes Contractor\\Planillas\\REYES CONSTRUCTION GORUP - 2022 CORPORATE TAX.pdf",
+        "documentType": "pdf",
+        "modifiedAt": "2025-12-24T19:54:43.589302",
+        "createdAt": "2025-12-24T19:54:42.227524",
+        "size": 2539435,
+        "lastModifiedFormatted": "2025-12-24 19:54",
+        "documentPeriodDate": null,
+        "documentPeriodFormatted": "2022"
+      }
+    ]
+  },
+  "totalFiles": 11
+}

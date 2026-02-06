@@ -1,0 +1,10426 @@
+{
+  "BS": [
+    {
+      "name": "Cash",
+      "current": 1683788.14,
+      "prior": 1386909.4,
+      "section": "CURRENT ASSETS",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Accounts Receivable less Allowances for Doubtful Accounts of $74,000 In 2025, $0 In 2024, and $0 In 2023",
+      "current": 2060455.71,
+      "prior": 2767725.34,
+      "section": "CURRENT ASSETS",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Retainage Receivable",
+      "current": 551353.41,
+      "prior": 1343983,
+      "section": "CURRENT ASSETS",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Accounts Receivable - Related Party",
+      "current": -14490,
+      "prior": 48121.33,
+      "section": "CURRENT ASSETS",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Other Accounts Receivable",
+      "current": 7124.39,
+      "prior": 9985.69,
+      "section": "CURRENT ASSETS",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Contract Assets",
+      "current": 1613528.73,
+      "prior": 1295861.64,
+      "section": "CURRENT ASSETS",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Prepaid Taxes",
+      "current": 79880.13,
+      "prior": 7678.77,
+      "section": "CURRENT ASSETS",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Prepaid Expenses",
+      "current": 75813.66,
+      "prior": 1632331.94,
+      "section": "CURRENT ASSETS",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Total Current Assets",
+      "current": 6057454.17,
+      "prior": 8492597.11,
+      "section": "CURRENT ASSETS",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Land",
+      "current": 207717.67,
+      "prior": 207717.67,
+      "section": "LAND, BUILDING AND EQUIPMENT",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 3.0
+    },
+    {
+      "name": "Leasehold Improvements",
+      "current": 13300,
+      "prior": 13000,
+      "section": "LAND, BUILDING AND EQUIPMENT",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 3.0
+    },
+    {
+      "name": "Machinery and Equipment",
+      "current": 715141.67,
+      "prior": 572993,
+      "section": "LAND, BUILDING AND EQUIPMENT",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 3.0
+    },
+    {
+      "name": "Furniture and Fixtures",
+      "current": 5910.57,
+      "prior": 0,
+      "section": "LAND, BUILDING AND EQUIPMENT",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 3.0
+    },
+    {
+      "name": "Motor Vehicles",
+      "current": 985107.57,
+      "prior": 681146.22,
+      "section": "LAND, BUILDING AND EQUIPMENT",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 3.0
+    },
+    {
+      "name": "Less: Accumulated Depreciation",
+      "current": -859325.67,
+      "prior": -392187,
+      "section": "LAND, BUILDING AND EQUIPMENT",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 4.0
+    },
+    {
+      "name": "Land, Building, and Equipment - Net",
+      "current": 1067851.81,
+      "prior": 1082669.89,
+      "section": "LAND, BUILDING AND EQUIPMENT",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 5.0
+    },
+    {
+      "name": "Right-of-Use Assets Under Operating Lease, Net",
+      "current": 156888.83,
+      "prior": 0,
+      "section": "LAND, BUILDING AND EQUIPMENT",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 3.0
+    },
+    {
+      "name": "Total Right of Use Assets",
+      "current": 156888.83,
+      "prior": 0,
+      "section": "LAND, BUILDING AND EQUIPMENT",
+      "row_hidden": true,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 5.0
+    },
+    {
+      "name": "Other Assets",
+      "current": 6346,
+      "prior": 154467,
+      "section": "LAND, BUILDING AND EQUIPMENT",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Total Other Assets",
+      "current": 6346,
+      "prior": 154467,
+      "section": "LAND, BUILDING AND EQUIPMENT",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "TOTAL ASSETS",
+      "current": 7288540.81,
+      "prior": 9729734,
+      "section": "TOTAL ASSETS",
+      "row_hidden": false,
+      "format": "_(\"$\"* #,##0_);_(\"$\"* \\(#,##0\\);_(\"$\"* \"-\"??_);_(@_)",
+      "indent": 4.0
+    },
+    {
+      "name": "Accounts Payable",
+      "current": 889853.5,
+      "prior": 2368498.4,
+      "section": "CURRENT LIABILITIES",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Contract Liability",
+      "current": 1439955.34,
+      "prior": 1181532,
+      "section": "CURRENT LIABILITIES",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Accrued Expenses",
+      "current": 839100.41,
+      "prior": 361687.74,
+      "section": "CURRENT LIABILITIES",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Payroll Taxes and Withholdings",
+      "current": 31340.98,
+      "prior": 25455.92,
+      "section": "CURRENT LIABILITIES",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Current Portion of Operating Lease Obligation",
+      "current": 156888.83,
+      "prior": 0,
+      "section": "CURRENT LIABILITIES",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Total Current Liabilities",
+      "current": 3357139.06,
+      "prior": 3937174.06,
+      "section": "CURRENT LIABILITIES",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "FINANCE LEASE OBLIGATIONS, Less Current Portion",
+      "current": 431160.13,
+      "prior": 478207.94,
+      "section": "CURRENT LIABILITIES",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 0
+    },
+    {
+      "name": "Total Long-Term Liabilities",
+      "current": 431160.13,
+      "prior": 478207.94,
+      "section": "CURRENT LIABILITIES",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "TOTAL LIABILITIES",
+      "current": 3788299.19,
+      "prior": 4415382,
+      "section": "TOTAL LIABILITIES",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 3.0
+    },
+    {
+      "name": "Retained Earnings",
+      "current": 3500241.62,
+      "prior": 5314352,
+      "section": "SHAREHOLDERS' EQUITY",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Total Shareholders' Equity",
+      "current": 3500241.62,
+      "prior": 5314352,
+      "section": "SHAREHOLDERS' EQUITY",
+      "row_hidden": true,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 3.0
+    },
+    {
+      "name": "TOTAL LIABILITIES AND SHAREHOLDERS' EQUITY",
+      "current": 7288540.81,
+      "prior": 9729734,
+      "section": "TOTAL LIABILITIES AND SHAREHOLDERS' EQUITY",
+      "row_hidden": false,
+      "format": "_(\"$\"* #,##0_);_(\"$\"* \\(#,##0\\);_(\"$\"* 0_)",
+      "indent": 4.0
+    }
+  ],
+  "IS": [
+    {
+      "name": "Revenue",
+      "current": 5955164.64,
+      "prior": 16288702.2,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 0
+    },
+    {
+      "name": "Labor",
+      "current": 641758.32,
+      "prior": 1717347.37,
+      "section": "General",
+      "row_hidden": true,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Equipment",
+      "current": 178270.63,
+      "prior": 868978.91,
+      "section": "General",
+      "row_hidden": true,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Depreciation and Amortization",
+      "current": 51163,
+      "prior": 0,
+      "section": "General",
+      "row_hidden": true,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Material",
+      "current": 548314.46,
+      "prior": 5169771.31,
+      "section": "General",
+      "row_hidden": true,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Subcontract",
+      "current": 967514.43,
+      "prior": 4480375.77,
+      "section": "General",
+      "row_hidden": true,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Administrative",
+      "current": 1246262.5,
+      "prior": 1001567.54,
+      "section": "General",
+      "row_hidden": true,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Other",
+      "current": 219367.27,
+      "prior": 2953.1,
+      "section": "General",
+      "row_hidden": true,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Cost of Revenue",
+      "current": 3868785.89,
+      "prior": 13240994,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 0
+    },
+    {
+      "name": "Gross Profit Before Transfer Ins (Outs) From (To) Affiliates",
+      "current": 2086378.75,
+      "prior": 3047708.2,
+      "section": "General",
+      "row_hidden": true,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Gross Profit",
+      "current": 2086378.75,
+      "prior": 3047708.2,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 3.0
+    },
+    {
+      "name": "Advertising",
+      "current": 0,
+      "prior": 525,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Bad Debts",
+      "current": 0,
+      "prior": 247456.97,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Bank Charges",
+      "current": 17998.18,
+      "prior": 11029.6,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Compensation and Employees' Benefits",
+      "current": 281726.26,
+      "prior": 533830,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Depreciation and Amortization",
+      "current": 28589.5,
+      "prior": 40174,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Donations",
+      "current": 1000,
+      "prior": 6350,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Freight Out and Deliveries",
+      "current": 1325,
+      "prior": 2315,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Insurances",
+      "current": 58577.72,
+      "prior": 11724,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Medical Insurance",
+      "current": 13217.95,
+      "prior": 8040,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Licenses and Permits",
+      "current": 1163.86,
+      "prior": 5932.09,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Meals and Entertainment",
+      "current": 2922.14,
+      "prior": 15520.86,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Office Expense",
+      "current": 25452.91,
+      "prior": 56513.54,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Payroll Taxes",
+      "current": 105811.16,
+      "prior": 61642.55,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Professional Development",
+      "current": 210,
+      "prior": 575,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Professional Services",
+      "current": 325925.05,
+      "prior": 50698,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Property and Other Taxes",
+      "current": 740.68,
+      "prior": 36695.06,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Rent",
+      "current": 24600,
+      "prior": 9250,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Repair and Maintenance",
+      "current": 12059.56,
+      "prior": 33928.55,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Telephone",
+      "current": 13668.45,
+      "prior": 26890,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Travel Expenses",
+      "current": 16319.95,
+      "prior": 52567.06,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Uniforms",
+      "current": 2238,
+      "prior": 13229.02,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Utilities",
+      "current": 12769.02,
+      "prior": 22114.34,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Vehicles",
+      "current": 65883.47,
+      "prior": 72259,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Workmens' Compensation",
+      "current": 0,
+      "prior": 3684.45,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Total General and Administrative Expenses",
+      "current": 1012198.86,
+      "prior": 1322944.09,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 3.0
+    },
+    {
+      "name": "Income from Operations",
+      "current": 1074179.89,
+      "prior": 1724764.11,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 3.0
+    },
+    {
+      "name": "Interest Expense",
+      "current": -13955.44,
+      "prior": -31071.36,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Total Other Income and Expense",
+      "current": -13955.44,
+      "prior": -31071.36,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 3.0
+    },
+    {
+      "name": "Income from Continuing Operations",
+      "current": 1060224.45,
+      "prior": 1693692.75,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 3.0
+    },
+    {
+      "name": "Income Before Income Tax Provision",
+      "current": 1060224.45,
+      "prior": 1693692.75,
+      "section": "General",
+      "row_hidden": true,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 3.0
+    },
+    {
+      "name": "Net Income",
+      "current": 1060224.45,
+      "prior": 1693692.75,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Change in Retained Earnings - For The Beginning of The Period",
+      "current": 506539.94,
+      "prior": 5532785.49,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Plus:",
+      "current": 3599435.16,
+      "prior": 1016054.24,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 4.0
+    },
+    {
+      "name": "Less: Withdrawals",
+      "current": -1665957.93,
+      "prior": -2928180.48,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 4.0
+    },
+    {
+      "name": "Change in Retained Earnings - For The End of The Period",
+      "current": 3500241.62,
+      "prior": 5314352,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(\"$\"* #,##0_);_(\"$\"* \\(#,##0\\);_(\"$\"* \"-\"??_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "1",
+      "current": 3,
+      "prior": 5,
+      "section": "General",
+      "row_hidden": false,
+      "format": "General",
+      "indent": 0
+    }
+  ],
+  "CF": [
+    {
+      "name": "Net Income",
+      "current": 1060224.45,
+      "prior": 1693692.75,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(\"$\"* #,##0_);_(\"$\"* \\(#,##0\\);_(\"$\"* \"-\"_);_(@_)",
+      "indent": 0
+    },
+    {
+      "name": "Depreciation and Amortization",
+      "current": 79752.5,
+      "prior": 40174,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Bad Debts",
+      "current": 0,
+      "prior": 247456.97,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "(Increase) Decrease in Accounts Receivable",
+      "current": 633269.63,
+      "prior": 136902.85,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "(Increase) Decrease in Retainage Receivable",
+      "current": 792629.59,
+      "prior": -759128.59,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "(Increase) Decrease in Accounts Receivable-Other",
+      "current": 2861.3,
+      "prior": -2625.25,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "(Increase) Decrease in Accounts Receivable - Related Party",
+      "current": 62611.33,
+      "prior": -28146.85,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "(Increase) Decrease in Contract Assets",
+      "current": -317667.09,
+      "prior": 2330478.36,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "(Increase) Decrease in Prepaid Assets",
+      "current": 1556518.28,
+      "prior": -1583614.02,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "(Increase) Decrease in Prepaid Taxes",
+      "current": -72201.36,
+      "prior": 19650.37,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "(Increase) Decrease in Other Long Term Assets",
+      "current": 148121,
+      "prior": -148121,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Increase (Decrease) in Accounts Payable",
+      "current": -1478644.9,
+      "prior": -153175.71,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Increase (Decrease) in Contract Liability",
+      "current": 258423.34,
+      "prior": 916099,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Increase (Decrease) in Accrued Expenses and Withholding",
+      "current": 483297.73,
+      "prior": 137886.79,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Total Adjustments",
+      "current": 2148971.35,
+      "prior": 1153836.92,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 0
+    },
+    {
+      "name": "Net Cash Provided (Used) by Operating Activities",
+      "current": 3209195.8,
+      "prior": 2847529.67,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(\"$\"* #,##0_);_(\"$\"* \\(#,##0\\);_(\"$\"* \"-\"??_);_(@_)",
+      "indent": 0
+    },
+    {
+      "name": "Purchases of Fixed Assets",
+      "current": -609209.42,
+      "prior": -249192.57,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Net Cash Provided (Used) by Investing Activities",
+      "current": -609209.42,
+      "prior": -249192.57,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(\"$\"* #,##0_);_(\"$\"* \\(#,##0\\);_(\"$\"* \"-\"??_);_(@_)",
+      "indent": 0
+    },
+    {
+      "name": "Proceeds from Capital Contributions",
+      "current": 3599435.16,
+      "prior": 1016054.24,
+      "section": "General",
+      "row_hidden": true,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Withdrawals",
+      "current": -1665957.93,
+      "prior": -2928180.48,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 1.0
+    },
+    {
+      "name": "Net Cash Provided (Used) by Financing Activities",
+      "current": 1933477.23,
+      "prior": -1912126.24,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(\"$\"* #,##0_);_(\"$\"* \\(#,##0\\);_(\"$\"* \"-\"??_);_(@_)",
+      "indent": 0
+    },
+    {
+      "name": "Net Increase (Decrease) in Cash",
+      "current": 4533463.61,
+      "prior": 686210.86,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 0
+    },
+    {
+      "name": "Cash at Beginning of Year",
+      "current": 1386909.4,
+      "prior": 794747.69,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 0
+    },
+    {
+      "name": "Cash at End of Year",
+      "current": 5920373.01,
+      "prior": 1480958.55,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(\"$\"* #,##0_);_(\"$\"* \\(#,##0\\);_(\"$\"* \"-\"??_);_(@_)",
+      "indent": 0
+    },
+    {
+      "name": "Right of Use Assets Adquisition through Operating Lease",
+      "current": 156888.83,
+      "prior": 0,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(* #,##0_);_(* \\(#,##0\\);_(* \"-\"_);_(@_)",
+      "indent": 2.0
+    },
+    {
+      "name": "Interest",
+      "current": 13955.44,
+      "prior": 31071.36,
+      "section": "General",
+      "row_hidden": false,
+      "format": "_(\"$\"* #,##0_);_(\"$\"* \\(#,##0\\);_(\"$\"* \"-\"??_);_(@_)",
+      "indent": 0
+    }
+  ],
+  "TaxLead": [
+    [
+      {
+        "v": "Tax Leadschedules",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Company",
+        "f": "General"
+      },
+      {
+        "v": "Reyes Contractor Group",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "2025-06-30 00:00:00",
+        "f": "mm-dd-yy"
+      },
+      {
+        "v": "2024-12-31 00:00:00",
+        "f": "mm-dd-yy"
+      },
+      {
+        "v": "2023-12-31 00:00:00",
+        "f": "mm-dd-yy"
+      },
+      {
+        "v": "2022-12-31 00:00:00",
+        "f": "mm-dd-yy"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "Current Period",
+        "f": "General"
+      },
+      {
+        "v": "Prior Period 1",
+        "f": "General"
+      },
+      {
+        "v": "Prior Period 2",
+        "f": "General"
+      },
+      {
+        "v": "Prior Period 3",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II A 3.00 Salarios, cominsiones y bonificaciones a empleados (125% Alternativa M\u00ednima)",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Compensation and Employees' Benefits",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Wages and Salaries",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6100 \u00b7 Payroll - Compensation:6110 \u00b7 Salaries - Reg",
+        "f": "General"
+      },
+      {
+        "v": 205037.32,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 270064.61,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 266103.96,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 305889.97,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6100 \u00b7 Payroll - Compensation:6115 \u00b7 Salaries - Overtime",
+        "f": "General"
+      },
+      {
+        "v": 1031.45,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 6696.48,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 6289.46,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 5183.56,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6100 \u00b7 Payroll - Compensation:6125 \u00b7 Vacations",
+        "f": "General"
+      },
+      {
+        "v": 26103.61,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 49668.01,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 62209.47,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 27995.48,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6100 \u00b7 Payroll - Compensation:6135 \u00b7 Bonus",
+        "f": "General"
+      },
+      {
+        "v": 24058,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 156121.7,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 100696.12,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 91984.67,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6100 \u00b7 Payroll - Compensation:6140 \u00b7 Sick",
+        "f": "General"
+      },
+      {
+        "v": 16448.92,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 37323.79,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 32352.4,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 34373.11,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6110 \u00b7 Salarios - Reg",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6115 \u00b7 Salarios - Overtime",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6125 \u00b7 Vacaciones",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6135 \u00b7 Bono",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6140 \u00b7 Enfermedad",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "66000 \u00b7 Payroll Expenses",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6110 \u00b7 Salaries - Reg",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6115 \u00b7 Salaries - Overtime",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6125 \u00b7 Vacations",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6135 \u00b7 Bonus",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6140 \u00b7 Sick",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6141 \u00b7 Covid-19 Sick",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6100 \u00b7 Payroll - Compensation:6130 \u00b7 Holiday",
+        "f": "General"
+      },
+      {
+        "v": 5202.88,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 7724.56,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 5203.88,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 1332,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6100 \u00b7 Payroll - Compensation:6141 \u00b7 Covid-19 Sick",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 2196.51,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6100 \u00b7 Payroll - Compensation:6150 \u00b7 Compensatory Time",
+        "f": "General"
+      },
+      {
+        "v": 3844.08,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 6230.85,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 872,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 2192,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6100 \u00b7 Payroll - Compensation",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6130 \u00b7 Holiday",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6150 \u00b7 Compensatory Time",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6198 \u00b7 Other Payroll Expenses",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Wages and Salaries Total",
+        "f": "General"
+      },
+      {
+        "v": 281726.26,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 533830,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 473727.29000000004,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 471147.29999999993,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Compensation and Employees' Benefits Total",
+        "f": "General"
+      },
+      {
+        "v": 281726.26,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 533830,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 473727.29000000004,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 471147.29999999993,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II A 3.00 Salarios, cominsiones y bonificaciones a empleados (125% Alternativa M\u00ednima) Total",
+        "f": "General"
+      },
+      {
+        "v": 281726.26,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 533830,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 473727.29000000004,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 471147.29999999993,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II A 5.00 Pagos por servicios prestados en Puerto Rico",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Professional Services",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Services Rendered in Puerto Rico",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6500 \u00b7 Professional Fees:6510 \u00b7 Accounting",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 8401.4,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 1250,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6500 \u00b7 Professional Fees:6520 \u00b7 Audit",
+        "f": "General"
+      },
+      {
+        "v": 19468.8,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 34788,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 33254,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 23850,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6500 \u00b7 Professional Fees:6530 \u00b7 Legal",
+        "f": "General"
+      },
+      {
+        "v": 1181.25,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 9434.5,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 13694.46,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 10383.66,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6500 \u00b7 Professional Fees:6540 \u00b7 Consulting",
+        "f": "General"
+      },
+      {
+        "v": 825,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 600,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 230,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 550,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6500 \u00b7 Professional Fees:6590 \u00b7 Labor-Prof Services",
+        "f": "General"
+      },
+      {
+        "v": 4450,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 5475.5,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 100,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 27471.38,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6500 \u00b7 Professional Fees:6595 \u00b7 Owners Professional",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6500 \u00b7 Professional Fees:6599 \u00b7 Other Professional Services",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": -12149,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 16051.05,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6510 \u00b7 Accounting",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6520 \u00b7 Audit",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6530 \u00b7 Legal",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6540 \u00b7 Consulting",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6590 \u00b7 Labor-Prof Services",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6595 \u00b7 Owners Professional",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6599 \u00b7 Other Professional Services",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6500 \u00b7 Professional Fees:6550 \u00b7 IT Computer & Network",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 400,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 780,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6500 \u00b7 Professional Fees",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6500 \u00b7 Professional Fees",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Services Rendered in Puerto Rico Total",
+        "f": "General"
+      },
+      {
+        "v": 25925.05,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 50698,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 43530.86,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 80336.09000000001,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Professional Services Total",
+        "f": "General"
+      },
+      {
+        "v": 25925.05,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 50698,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 43530.86,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 80336.09000000001,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Professional Development",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Professional Development - Professional Services Rended in Puerto Rico",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6100 \u00b7 Payroll - Compensation:6155 \u00b7 Trainings",
+        "f": "General"
+      },
+      {
+        "v": 210,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 575,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 3083.04,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 241,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Professional Development - Professional Services Rended in Puerto Rico Total",
+        "f": "General"
+      },
+      {
+        "v": 210,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 575,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 3083.04,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 241,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Professional Development Total",
+        "f": "General"
+      },
+      {
+        "v": 210,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 575,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 3083.04,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 241,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II A 5.00 Pagos por servicios prestados en Puerto Rico Total",
+        "f": "General"
+      },
+      {
+        "v": 26135.05,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 51273,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 46613.9,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 80577.09000000001,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II A 8.20 Alquiler, renta y c\u00e1nones pagados: Inmueble",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Rent",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Real Property Rent",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6700 \u00b7 Other Operating Expenses:6750 \u00b7 Rent Expense",
+        "f": "General"
+      },
+      {
+        "v": 24600,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 9250,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 49200,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 49561.64,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6750 \u00b7 Rent Expense",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Real Property Rent Total",
+        "f": "General"
+      },
+      {
+        "v": 24600,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 9250,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 49200,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 49561.64,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Rent Total",
+        "f": "General"
+      },
+      {
+        "v": 24600,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 9250,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 49200,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 49561.64,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II A 8.20 Alquiler, renta y c\u00e1nones pagados: Inmueble Total",
+        "f": "General"
+      },
+      {
+        "v": 24600,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 9250,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 49200,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 49561.64,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II A 9.00 Primas de seguro",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Insurances",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Insurances",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6700 \u00b7 Other Operating Expenses:6775 \u00b7 Insurance/Bonds",
+        "f": "General"
+      },
+      {
+        "v": 58577.72,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 11724,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 43415.41,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 48442.98,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6775 \u00b7 Insurance/Bonds",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Insurances Total",
+        "f": "General"
+      },
+      {
+        "v": 58577.72,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 11724,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 43415.41,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 48442.98,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Insurances Total",
+        "f": "General"
+      },
+      {
+        "v": 58577.72,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 11724,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 43415.41,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 48442.98,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II A 9.00 Primas de seguro Total",
+        "f": "General"
+      },
+      {
+        "v": 58577.72,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 11724,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 43415.41,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 48442.98,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II A 10.00 Servicios de telecomunicaciones",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Telephone",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Telephone",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6100 \u00b7 Payroll - Compensation:6195 \u00b7 Cellphone",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6300 \u00b7 Utilities:6330 \u00b7 Cellphones/Telephone/Internet",
+        "f": "General"
+      },
+      {
+        "v": 13668.45,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 26890,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 19775.39,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 17167.87,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6195 \u00b7 Telefono/Celulares",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6330 \u00b7 Cellphones/Telephone/Internet",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6550 \u00b7 IT Computer & Network",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Telephone Total",
+        "f": "General"
+      },
+      {
+        "v": 13668.45,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 26890,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 19775.39,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 17167.87,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Telephone Total",
+        "f": "General"
+      },
+      {
+        "v": 13668.45,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 26890,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 19775.39,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 17167.87,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II A 10.00 Servicios de telecomunicaciones Total",
+        "f": "General"
+      },
+      {
+        "v": 13668.45,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 26890,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 19775.39,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 17167.87,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II A 13.00 Anuncios",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Advertising",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Advertising",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6700 \u00b7 Other Operating Expenses:6715 \u00b7 Marketing",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 525,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 300,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 768.02,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6715 \u00b7 Marketing",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Advertising Total",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 525,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 300,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 768.02,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Advertising Total",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 525,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 300,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 768.02,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II A 13.00 Anuncios Total",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 525,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 300,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 768.02,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II B 21.30 Intereses sobre deudas del negocio: y Otros",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Interest Expense",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Interest on business debts: Others",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "8900 \u00b7 OTHER EXPENSES:8930 \u00b7 Interest Expense",
+        "f": "General"
+      },
+      {
+        "v": 13955.44,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 31071.36,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 43647.18,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 64375.65,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "8930 \u00b7 Interest Expense",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6771 \u00b7 Loan Cost",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6700 \u00b7 Other Operating Expenses:6771 \u00b7 Loan Cost",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 5442,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Interest on business debts: Others Total",
+        "f": "General"
+      },
+      {
+        "v": 13955.44,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 31071.36,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 43647.18,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 69817.65,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Interest Expense Total",
+        "f": "General"
+      },
+      {
+        "v": 13955.44,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 31071.36,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 43647.18,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 69817.65,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II B 21.30 Intereses sobre deudas del negocio: y Otros Total",
+        "f": "General"
+      },
+      {
+        "v": 13955.44,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 31071.36,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 43647.18,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 69817.65,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II B 22.a1 Contribuci\u00f3n sobre la propiedad: Mueble",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Property and Other Taxes",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Property and other taxes",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "8900 \u00b7 OTHER EXPENSES:6711 \u00b7 Property Taxes",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Property and other taxes Total",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Property and Other Taxes Total",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II B 22.a1 Contribuci\u00f3n sobre la propiedad: Mueble Total",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II B 22.a2 Contribuci\u00f3n sobre la propiedad: Inmueble",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Property and Other Taxes",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Movable Property Taxes",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "8905 \u00b7 Property Taxes",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "8900 \u00b7 OTHER EXPENSES:8905 \u00b7 Property Taxes",
+        "f": "General"
+      },
+      {
+        "v": 740.68,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 1627.15,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 1627.16,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 8609.91,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Movable Property Taxes Total",
+        "f": "General"
+      },
+      {
+        "v": 740.68,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 1627.15,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 1627.16,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 8609.91,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Property and Other Taxes Total",
+        "f": "General"
+      },
+      {
+        "v": 740.68,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 1627.15,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 1627.16,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 8609.91,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II B 22.a2 Contribuci\u00f3n sobre la propiedad: Inmueble Total",
+        "f": "General"
+      },
+      {
+        "v": 740.68,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 1627.15,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 1627.16,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 8609.91,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II B 22.b1 Otras contribuciones: Patentes",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Licenses and Permits",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Municipal Taxes",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6700 \u00b7 Other Operating Expenses:6710 \u00b7 Patente Municipal",
+        "f": "General"
+      },
+      {
+        "v": 538.74,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 3445.61,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6710 \u00b7 Patente Municipal",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Municipal Taxes Total",
+        "f": "General"
+      },
+      {
+        "v": 538.74,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 3445.61,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Licenses and Permits Total",
+        "f": "General"
+      },
+      {
+        "v": 538.74,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 3445.61,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II B 22.b1 Otras contribuciones: Patentes Total",
+        "f": "General"
+      },
+      {
+        "v": 538.74,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 3445.61,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II B 22.b2 Otras contribuciones: Licencias",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Licenses and Permits",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Licenses",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6700 \u00b7 Other Operating Expenses:6790 \u00b7 Business Licenses and Permits",
+        "f": "General"
+      },
+      {
+        "v": 625.12,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 2486.48,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 1835.62,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 16872.72,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6790 \u00b7 Business Licenses and Permits",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Licenses Total",
+        "f": "General"
+      },
+      {
+        "v": 625.12,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 2486.48,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 1835.62,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 16872.72,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Licenses and Permits Total",
+        "f": "General"
+      },
+      {
+        "v": 625.12,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 2486.48,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 1835.62,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 16872.72,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II B 22.b2 Otras contribuciones: Licencias Total",
+        "f": "General"
+      },
+      {
+        "v": 625.12,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 2486.48,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 1835.62,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 16872.72,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II B 22.b3 Otras contribuciones: Y Otros",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Property and Other Taxes",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Other Taxes",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6700 \u00b7 Other Operating Expenses:6711 \u00b7 . Other Tax Expense",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 34813.91,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Other Taxes Total",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 34813.91,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Property and Other Taxes Total",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 34813.91,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II B 22.b3 Otras contribuciones: Y Otros Total",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 34813.91,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II B 22.c P\u00f3liza del Fondo del Seguro del Estado",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Workmens' Compensation",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Workmens' Compensation",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6000 \u00b7 EXPENSES:6200 \u00b7 Payroll - Taxes:6260 \u00b7 Fondo Seguro Estado",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 3684.45,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 3586.85,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 6031.08,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "6260 \u00b7 Fondo Seguro Estado",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Workmens' Compensation Total",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 3684.45,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 3586.85,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 6031.08,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Workmens' Compensation Total",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 3684.45,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 3586.85,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 6031.08,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II B 22.c P\u00f3liza del Fondo del Seguro del Estado Total",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 3684.45,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 3586.85,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 6031.08,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Parte II B 22.d Impuesto sobre ventas y uso",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Property and Other Taxes",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Sales and Use Tax",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "8925 \u00b7 Levantes - IVU",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "8900 \u00b7 OTHER EXPENSES:8925 \u00b7 Levantes - IVU",
+        "f": "General"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 254,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 811.89,
+        "f": "#,##0.00"
+      },
+      {
+        "v": 13925.53,
+        "f": "#,##0.00"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ]
+  ],
+  "Lead": [
+    [
+      {
+        "v": "Company",
+        "f": "General"
+      },
+      {
+        "v": "(Multiple Items)",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "Error: Select the correct Company: Reyes Contractor Group",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "Values",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Row Labels",
+        "f": "General"
+      },
+      {
+        "v": "Type",
+        "f": "General"
+      },
+      {
+        "v": "FSAssigned",
+        "f": "General"
+      },
+      {
+        "v": ":Unadjusted",
+        "f": "General"
+      },
+      {
+        "v": ":AJE",
+        "f": "General"
+      },
+      {
+        "v": ":ICE",
+        "f": "General"
+      },
+      {
+        "v": ":Current",
+        "f": "General"
+      },
+      {
+        "v": ":Prior1",
+        "f": "General"
+      },
+      {
+        "v": ":Diff1",
+        "f": "General"
+      },
+      {
+        "v": ":CHANGE%",
+        "f": "General"
+      },
+      {
+        "v": ":Prior2",
+        "f": "General"
+      },
+      {
+        "v": ":Diff2",
+        "f": "General"
+      },
+      {
+        "v": ":Prior3",
+        "f": "General"
+      },
+      {
+        "v": ":Diff3",
+        "f": "General"
+      }
+    ],
+    [
+      {
+        "v": "Grand Total",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "General"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00_);[Red](#,##0.00)"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00_);[Red](#,##0.00)"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00_);[Red](#,##0.00)"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00_);[Red](#,##0.00)"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00_);[Red](#,##0.00)"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00_);[Red](#,##0.00)"
+      },
+      {
+        "v": 0,
+        "f": "#,##0.00_);[Red](#,##0.00)"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00_);[Red](#,##0.00)"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00_);[Red](#,##0.00)"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00_);[Red](#,##0.00)"
+      },
+      {
+        "v": "",
+        "f": "#,##0.00_);[Red](#,##0.00)"
+      }
+    ]
+  ],
+  "Metadata": {
+    "SourceFile": "Reyes Contractor FS Rev157-14 .xlsm",
+    "PdfAvailable": true,
+    "CurrentYearLabel": "Current Year",
+    "PriorYearLabel": "Prior Year"
+  }
+}

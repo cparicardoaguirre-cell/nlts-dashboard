@@ -1,0 +1,85 @@
+{
+  "company": "Reyes Contractor Group",
+  "asOf": "2026-02-06",
+  "source": "Extracted from Excel",
+  "solvencyRatios": [
+    {
+      "name": "Current Ratio",
+      "current": 1.8043500914734225,
+      "prior": 2.1570286150874414,
+      "unit": "",
+      "status": "good",
+      "industryBenchmark": 1.5,
+      "industryLabel": "Construction Industry Avg"
+    },
+    {
+      "name": "Quick Ratio",
+      "current": 1.8043500914734225,
+      "prior": 2.1570286150874414,
+      "unit": "",
+      "status": "good",
+      "industryBenchmark": 1.0,
+      "industryLabel": "Likely Standard"
+    }
+  ],
+  "profitabilityRatios": [
+    {
+      "name": "Net Profit Margin",
+      "current": 0.1780344480954602,
+      "prior": 0.10397960065842447,
+      "unit": "%",
+      "status": "good",
+      "industryBenchmark": 0.05,
+      "industryLabel": "Target"
+    },
+    {
+      "name": "Gross Profit Margin",
+      "current": 0.3503477865223219,
+      "prior": 0.187105649214951,
+      "unit": "%",
+      "status": "good",
+      "industryBenchmark": 0.25,
+      "industryLabel": "Target"
+    },
+    {
+      "name": "Return on Assets (ROA)",
+      "current": 0.14546456933400911,
+      "prior": 0.17407390068423248,
+      "unit": "%",
+      "status": "good",
+      "industryBenchmark": 0.05,
+      "industryLabel": "Good"
+    },
+    {
+      "name": "Return on Equity (ROE)",
+      "current": 0.3029003609185128,
+      "prior": 0.3187016497966262,
+      "unit": "%",
+      "status": "good",
+      "industryBenchmark": 0.15,
+      "industryLabel": "Excellent"
+    }
+  ],
+  "safetyRatios": [
+    {
+      "name": "Debt to Equity",
+      "current": 1.0822964815783203,
+      "prior": 0.8308410884337357,
+      "unit": "",
+      "status": "good",
+      "industryBenchmark": 1.5,
+      "industryLabel": "Max Recommended"
+    },
+    {
+      "name": "Debt Ratio",
+      "current": 0.5197609904032355,
+      "prior": 0.45380295083092714,
+      "unit": "",
+      "status": "warning",
+      "industryBenchmark": 0.5,
+      "industryLabel": "Conservative"
+    }
+  ],
+  "leadingIndicators": [],
+  "assetManagementRatios": []
+}
